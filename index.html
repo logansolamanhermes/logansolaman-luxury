@@ -6,12 +6,12 @@
 <meta name="color-scheme" content="light">
 <meta name="theme-color" content="#122840">
 <title>Logan Solaman — The Store Architect | Shopify Systems, Built to Last</title>
-<meta name="description" content="Logan Solaman builds Shopify systems the way an architect builds load-bearing walls: storefront engineering, custom apps, technical SEO and growth operations. Ten years, 18 systems, 50 free merchant tools, working remotely with brands worldwide.">
+<meta name="description" content="Logan Solaman builds Shopify systems the way an architect builds load-bearing walls: storefront engineering, custom apps, technical SEO and growth operations. Ten years, 19 systems, 50 free merchant tools, working remotely with brands worldwide.">
 <link rel="canonical" href="https://logansolaman.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Logan Solaman">
 <meta property="og:title" content="Logan Solaman — The Store Architect">
-<meta property="og:description" content="Stores don't grow by accident. Shopify storefront engineering, custom apps, technical SEO and growth operations — ten years, 18 systems, 50 free tools, for brands worldwide.">
+<meta property="og:description" content="Stores don't grow by accident. Shopify storefront engineering, custom apps, technical SEO and growth operations — ten years, 19 systems, 50 free tools, for brands worldwide.">
 <meta property="og:url" content="https://logansolaman.com/">
 <meta name="twitter:card" content="summary">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23122840'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='36' fill='%23FAF8F3' text-anchor='middle'%3EL%3C/text%3E%3C/svg%3E">
@@ -479,7 +479,7 @@ footer h4{font-size:11.5px;font-weight:500;letter-spacing:.32em;text-transform:u
    <aside class="factrail" aria-label="Facts">
     <div class="fact"><span class="fk" data-i18n="factEstK">Established</span><span class="fv">2016</span></div>
     <div class="fact"><span class="fk" data-i18n="factYearsK">Experience</span><span class="fv" data-i18n="factYearsV">Ten years</span></div>
-    <div class="fact"><span class="fk" data-i18n="factSystemsK">Systems Built</span><span class="fv" data-i18n="factSystemsV">18 in the archive</span></div>
+    <div class="fact"><span class="fk" data-i18n="factSystemsK">Systems Built</span><span class="fv" data-i18n="factSystemsV">19 in the archive</span></div>
     <div class="fact"><span class="fk" data-i18n="factToolsK">Merchant Tools</span><span class="fv" data-i18n="factToolsV">50, free to use</span></div>
     <div class="fact"><span class="fk" data-i18n="factReachK">Reach</span><span class="fv" data-i18n="factReachV">Brands worldwide</span></div>
     <div class="fact"><span class="fk" data-i18n="factWhereK">Working</span><span class="fv" data-i18n="factWhereV">Worldwide, remote-first</span></div>
@@ -493,12 +493,12 @@ footer h4{font-size:11.5px;font-weight:500;letter-spacing:.32em;text-transform:u
  <section id="work"><div class="wrap">
   <div class="sec-head reveal">
    <p class="eyebrow" data-i18n="workEyebrow">Selected Work</p>
-   <h2 data-i18n="workTitle">Eighteen systems,<br>built to last.</h2>
-   <p data-i18n="workSub">Sixteen live, two in progress. Each one a storefront, a system, or both — open any case to read the full story.</p>
+   <h2 data-i18n="workTitle">Nineteen systems,<br>built to last.</h2>
+   <p data-i18n="workSub">Seventeen live, two in progress. Each one a storefront, a system, or both — open any project to see it in full.</p>
   </div>
   <div class="filters" id="workFilters" role="group" aria-label="Filter work by category"></div>
   <div class="work-grid" id="workGrid"></div>
-  <p class="work-note reveal" data-i18n="workNote">Screenshots are of the actual sites; projects without a public screenshot are labelled as such. Case files open on logansolaman.com, where each project is documented in full.</p>
+  <p class="work-note reveal" data-i18n="workNote">Screenshots are of the actual sites; projects without a public screenshot are labelled as such. Most case files open on logansolaman.com, where each project is documented in full.</p>
  </div></section>
 
  <!-- ================= SERVICES ================= -->
@@ -657,12 +657,17 @@ var CATS=[
  {id:"SERVICE",en:"Service"},
  {id:"CRAFT",en:"Craft"}
 ];
-/* Screenshots of the actual sites, copied from logansolaman.com/assets/cases/
+/* Case 19 (2R Yakushima, latest) links to the live site itself; its
+   screenshot was captured from new.2r-yakushima.com into assets/cases/.
+   The other screenshots are of the actual sites, copied from logansolaman.com/assets/cases/
    into assets/cases/ so this page is self-contained. Cases 4, 5 and 15 have
    no public screenshot on the live site (in progress / internal system),
    so they carry an honest labelled plate instead of a fake screenshot. */
 var NO_SHOT={4:true,5:true,15:true};
 var CASES=[
+ {n:19,name:"2R YAKUSHIMA",type:"LUXURY",market:{en:"Japan"},status:"live",site:true,
+  url:"https://new.2r-yakushima.com",stack:"Static Site · Multilingual · Booking.com",
+  line:{en:"The latest build — a luxury retreat website rebuilt as a fast static site, multilingual throughout, with reservations handed to Booking.com."}},
  {n:1,name:"ALPAKA GEAR",type:"OUTDOOR",market:{en:"Flagship Store"},status:"live",stack:"Shopify",
   line:{en:"A flagship store — a full sling and backpack catalog, with durability and comfort specs that read clearly."}},
  {n:2,name:"SUUNTO",type:"OUTDOOR",market:{en:"Official Store"},status:"live",stack:"Shopify · Localisation",
@@ -701,7 +706,7 @@ var CASES=[
   line:{en:"A wholesale oolong storefront with estate provenance and certificates, in a playful identity."}}
 ];
 CASES.forEach(function(c){
- c.url="https://logansolaman.com/cases/case"+String(c.n).padStart(2,"0")+"/";
+ if(!c.url)c.url="https://logansolaman.com/cases/case"+String(c.n).padStart(2,"0")+"/";
 });
 var STATUS={live:{en:"Live"},progress:{en:"In Progress"},
  internal:{en:"Live · Internal"}};
@@ -751,7 +756,7 @@ var QUOTES=[
 ];
 var FAQ=[
  {q:{en:"What do you actually do?"},
-  a:{en:"Operator and engineer in one: Shopify storefront engineering, theme customization, custom applications, technical SEO and growth operations — ten years, and eighteen systems in the archive."}},
+  a:{en:"Operator and engineer in one: Shopify storefront engineering, theme customization, custom applications, technical SEO and growth operations — ten years, and nineteen systems in the archive."}},
  {q:{en:"Is this just a theme with a logo?"},
   a:{en:"No. Full builds from blank repository to launch day, with custom architecture tuned to your brand and traffic. Themes are starting points, not destinations."}},
  {q:{en:"How much does a build cost?"},
@@ -801,14 +806,14 @@ var I18N={
  aboutBody2:{en:"If it can’t be measured, it doesn’t ship."},
  factEstK:{en:"Established"},factYearsK:{en:"Experience"},
  factYearsV:{en:"Ten years"},
- factSystemsK:{en:"Systems Built"},factSystemsV:{en:"18 in the archive"},
+ factSystemsK:{en:"Systems Built"},factSystemsV:{en:"19 in the archive"},
  factToolsK:{en:"Merchant Tools"},factToolsV:{en:"50, free to use"},
  factReachK:{en:"Reach"},factReachV:{en:"Brands worldwide"},
  factWhereK:{en:"Working"},factWhereV:{en:"Worldwide, remote-first"},
  workEyebrow:{en:"Selected Work"},
- workTitle:{en:"Eighteen systems,<br>built to last."},
- workSub:{en:"Sixteen live, two in progress. Each one a storefront, a system, or both — open any case to read the full story."},
- workNote:{en:"Screenshots are of the actual sites; projects without a public screenshot are labelled as such. Case files open on logansolaman.com, where each project is documented in full."},
+ workTitle:{en:"Nineteen systems,<br>built to last."},
+ workSub:{en:"Seventeen live, two in progress. Each one a storefront, a system, or both — open any project to see it in full."},
+ workNote:{en:"Screenshots are of the actual sites; projects without a public screenshot are labelled as such. Most case files open on logansolaman.com, where each project is documented in full."},
  svcEyebrow:{en:"Services"},
  svcTitle:{en:"What I build,<br>and how it holds up."},
  priceEyebrow:{en:"Pricing"},
@@ -861,7 +866,7 @@ function plate(c){
  }
  var alt=c.name+" — screenshot of the actual site";
  return '<span class="plate"><img src="assets/cases/case'+num+'.webp" alt="'+esc(alt)+'"'
-  +' width="800" height="600" loading="lazy" decoding="async"></span>';
+  +' width="'+(c.n===19?900:800)+'" height="'+(c.n===19?599:600)+'" loading="lazy" decoding="async"></span>';
 }
 function renderWork(){
  $("#workFilters").innerHTML=CATS.map(function(cat){
@@ -875,14 +880,14 @@ function renderWork(){
  $("#workGrid").innerHTML=CASES.map(function(c){
   var show=activeFilter==="all"||activeFilter===c.type;
   return '<a class="case'+(show?"":" hide")+'" href="'+c.url+'" target="_blank" rel="noopener"'
-   +' aria-label="'+esc(c.name)+' — open the case file">'
+   +' aria-label="'+esc(c.name)+(c.site?' — visit the site':' — open the case file')+'">'
    +plate(c)
    +'<span class="cbody">'
    +'<span class="meta">'+esc(t(catName[c.type]))+' · '+esc(t(c.market))+' · '+esc(t(STATUS[c.status]))+'</span>'
    +'<h3>'+esc(c.name)+'</h3>'
    +'<span class="line">'+esc(t(c.line))+'</span>'
    +'<span class="stack">'+esc(c.stack)+'</span>'
-   +'<span class="more">Discover More <span class="arr" aria-hidden="true">›</span></span>'
+   +'<span class="more">'+(c.site?"Visit the Site":"Discover More")+' <span class="arr" aria-hidden="true">›</span></span>'
    +'</span></a>';
  }).join("");
 }
