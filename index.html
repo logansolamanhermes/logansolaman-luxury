@@ -498,7 +498,7 @@ footer h4{font-size:11.5px;font-weight:500;letter-spacing:.32em;text-transform:u
   </div>
   <div class="filters" id="workFilters" role="group" aria-label="Filter work by category"></div>
   <div class="work-grid" id="workGrid"></div>
-  <p class="work-note reveal" data-i18n="workNote">Screenshots are of the actual sites; projects without a public screenshot are labelled as such. Most case files open on logansolaman.com, where each project is documented in full.</p>
+  <p class="work-note reveal" data-i18n="workNote">Screenshots are of the actual sites; projects without a public screenshot are labelled as such. Each project is documented in full on its own page.</p>
  </div></section>
 
  <!-- ================= SERVICES ================= -->
@@ -535,7 +535,7 @@ footer h4{font-size:11.5px;font-weight:500;letter-spacing:.32em;text-transform:u
   </div>
   <div class="acc" id="toolsAcc"></div>
   <p style="text-align:center;margin-top:52px">
-   <a class="btn line" href="https://logansolaman.com/tools/" target="_blank" rel="noopener" data-i18n="toolsCta">Open the Tools</a>
+   <a class="btn line" href="tools/" target="_blank" rel="noopener" data-i18n="toolsCta">Open the Tools</a>
   </p>
  </div></section>
 
@@ -706,7 +706,7 @@ var CASES=[
   line:{en:"A wholesale oolong storefront with estate provenance and certificates, in a playful identity."}}
 ];
 CASES.forEach(function(c){
- if(!c.url)c.url="https://logansolaman.com/cases/case"+String(c.n).padStart(2,"0")+"/";
+ c.detail="cases/case"+String(c.n).padStart(2,"0")+"/"; if(!c.url)c.url=c.detail; else c.url=c.detail;
 });
 var STATUS={live:{en:"Live"},progress:{en:"In Progress"},
  internal:{en:"Live · Internal"}};
@@ -813,7 +813,7 @@ var I18N={
  workEyebrow:{en:"Selected Work"},
  workTitle:{en:"Nineteen systems,<br>built to last."},
  workSub:{en:"Seventeen live, two in progress. Each one a storefront, a system, or both — open any project to see it in full."},
- workNote:{en:"Screenshots are of the actual sites; projects without a public screenshot are labelled as such. Most case files open on logansolaman.com, where each project is documented in full."},
+ workNote:{en:"Screenshots are of the actual sites; projects without a public screenshot are labelled as such. Each project is documented in full on its own page."},
  svcEyebrow:{en:"Services"},
  svcTitle:{en:"What I build,<br>and how it holds up."},
  priceEyebrow:{en:"Pricing"},
@@ -887,7 +887,7 @@ function renderWork(){
    +'<h3>'+esc(c.name)+'</h3>'
    +'<span class="line">'+esc(t(c.line))+'</span>'
    +'<span class="stack">'+esc(c.stack)+'</span>'
-   +'<span class="more">'+(c.site?"Visit the Site":"Discover More")+' <span class="arr" aria-hidden="true">›</span></span>'
+   +'<span class="more">'+"Discover More"+' <span class="arr" aria-hidden="true">›</span></span>'
    +'</span></a>';
  }).join("");
 }
@@ -937,7 +937,7 @@ function renderPricing(){
 function renderTools(){
  $("#toolsAcc").innerHTML=TOOL_CATS.map(function(cat,i){
   var list="<ul>"+cat.tools.map(function(tool){return "<li>"+esc(tool)+"</li>"}).join("")+"</ul>"
-   +'<p class="tools-link"><a class="more" href="https://logansolaman.com/tools/" target="_blank" rel="noopener">'
+   +'<p class="tools-link"><a class="more" href="tools/" target="_blank" rel="noopener">'
    +"Use These Tools"+' <span class="arr" aria-hidden="true">›</span></a></p>';
   return accItem(String(i+1).padStart(2,"0"),t(cat.name)+" · 10",list,i===0);
  }).join("");
