@@ -6,17 +6,17 @@
 <meta name="color-scheme" content="light">
 <meta name="theme-color" content="#122840">
 <title>Logan Solaman — The Store Architect | Shopify Systems, Built to Last</title>
-<meta name="description" content="Logan Solaman builds Shopify systems the way an architect builds load-bearing walls: storefront engineering, custom apps, technical SEO and growth operations. Ten years, 18 systems, 50 free merchant tools.">
+<meta name="description" content="Logan Solaman builds Shopify systems the way an architect builds load-bearing walls: storefront engineering, custom apps, technical SEO and growth operations. Ten years, 18 systems, 50 free merchant tools, working remotely with brands worldwide.">
 <link rel="canonical" href="https://logansolaman.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Logan Solaman">
 <meta property="og:title" content="Logan Solaman — The Store Architect">
-<meta property="og:description" content="Stores don't grow by accident. Shopify storefront engineering, custom apps, technical SEO and growth operations — ten years, 18 systems, 50 free tools.">
+<meta property="og:description" content="Stores don't grow by accident. Shopify storefront engineering, custom apps, technical SEO and growth operations — ten years, 18 systems, 50 free tools, for brands worldwide.">
 <meta property="og:url" content="https://logansolaman.com/">
 <meta name="twitter:card" content="summary">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23122840'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='36' fill='%23FAF8F3' text-anchor='middle'%3EL%3C/text%3E%3C/svg%3E">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"ProfessionalService","name":"Logan Solaman — The Store Architect","url":"https://logansolaman.com/","email":"hello@logansolaman.com","telephone":"+85255664977","foundingDate":"2016","description":"Shopify storefront engineering, theme customization, custom apps, technical SEO and growth operations.","knowsLanguage":["en","zh-Hant"]}
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"Logan Solaman — The Store Architect","url":"https://logansolaman.com/","email":"hello@logansolaman.com","telephone":"+85255664977","foundingDate":"2016","description":"Shopify storefront engineering, theme customization, custom apps, technical SEO and growth operations.","knowsLanguage":["en"],"areaServed":"Worldwide"}
 </script>
 <style>
 /* Self-hosted type (relative paths — works on GitHub Pages subpath and custom domain) */
@@ -40,8 +40,8 @@
  --bg:#FAF8F3; --white:#FFFFFF; --navy:#122840; --navy-2:#0D1E31; --ink:#1C2733;
  --grey:#6B7280; --grey-2:#8A9199; --hair:#D8DDE3; --hair-warm:#E4DED2;
  --stone:#EFEAE0; --amber:#B08D57;
- --serif:'Cormorant Garamond','Songti TC','Noto Serif TC','PMingLiU',Georgia,serif;
- --sans:'Jost','PingFang TC','Noto Sans TC','Microsoft JhengHei',system-ui,sans-serif;
+ --serif:'Cormorant Garamond',Georgia,serif;
+ --sans:'Jost',system-ui,sans-serif;
 }
 *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
 html{scroll-behavior:smooth}
@@ -92,18 +92,13 @@ nav.main a::after{content:"";position:absolute;left:0;right:100%;bottom:2px;heig
  background:currentColor;transition:right .45s ease}
 nav.main a:hover::after{right:0}
 .head-right{display:flex;align-items:center;gap:18px;flex:none;margin-left:auto}
-.lang{display:flex;align-items:center;gap:7px;font-family:var(--serif);font-size:13px;font-weight:600;
- letter-spacing:.14em;color:var(--bg);transition:color .5s ease}
-.lang button{color:inherit;opacity:.55;padding:8px 2px;min-height:40px;transition:opacity .3s}
-.lang button.on{opacity:1;text-decoration:underline;text-underline-offset:5px}
-.lang .sep{opacity:.4}
 .head-cta{font-family:var(--serif);font-size:13px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;
  padding:12px 24px;border-radius:2px;border:1px solid var(--bg);background:var(--bg);color:var(--navy);
  transition:background .45s,color .45s,border-color .45s;white-space:nowrap}
 #menuBtn{display:none;width:44px;height:44px;align-items:center;justify-content:center;color:var(--bg)}
 #menuBtn svg{width:26px;height:26px}
 header.solid{background:rgba(250,248,243,.97);box-shadow:0 1px 0 var(--hair)}
-header.solid .brand,header.solid nav.main a,header.solid .lang,header.solid #menuBtn{color:var(--navy)}
+header.solid .brand,header.solid nav.main a,header.solid #menuBtn{color:var(--navy)}
 header.solid .head-cta{background:var(--navy);border-color:var(--navy);color:var(--bg)}
 #mobileNav{display:none;background:var(--bg);border-bottom:1px solid var(--hair);padding:10px 24px 26px}
 #mobileNav.open{display:block}
@@ -173,9 +168,18 @@ section{padding:130px 0 0}
 .case{display:flex;flex-direction:column;background:var(--white);border:1px solid var(--hair-warm);
  transition:opacity .6s ease}
 .case.hide{display:none}
-.case .plate{aspect-ratio:3/2;overflow:hidden}
-.case .plate svg{width:100%;height:100%;transition:transform 1.1s ease}
-.case:hover .plate svg{transform:scale(1.035)}
+.case .plate{display:block;aspect-ratio:3/2;overflow:hidden;background:var(--stone)}
+.case .plate img{width:100%;height:100%;object-fit:cover;object-position:top center;
+ transition:transform 1.1s ease}
+.case:hover .plate img{transform:scale(1.035)}
+.case .plate.no-shot{display:flex;flex-direction:column;align-items:center;justify-content:center;
+ text-align:center;padding:28px;background:var(--stone)}
+.case .plate.no-shot .ns-k{font-size:10.5px;font-weight:500;letter-spacing:.32em;
+ text-transform:uppercase;color:var(--amber)}
+.case .plate.no-shot .ns-name{font-family:var(--serif);font-size:clamp(24px,3vw,32px);
+ font-weight:500;letter-spacing:.14em;color:var(--navy);margin-top:14px;line-height:1.25}
+.case .plate.no-shot .ns-line{color:var(--grey);font-size:15px;margin-top:12px;max-width:300px;line-height:1.6}
+.case .plate.no-shot .ns-rule{width:44px;height:1px;background:var(--amber);margin-top:20px}
 .case .cbody{padding:28px 28px 30px;display:flex;flex-direction:column;flex:1}
 .case .meta{font-size:11px;font-weight:500;letter-spacing:.28em;text-transform:uppercase;color:var(--grey-2);
  padding-bottom:16px;border-bottom:1px solid var(--hair)}
@@ -350,11 +354,6 @@ footer h4{font-size:11.5px;font-weight:500;letter-spacing:.32em;text-transform:u
    <a href="#faq" data-i18n="navFaq">Questions</a>
   </nav>
   <div class="head-right">
-   <div class="lang" role="group" aria-label="Language / 語言">
-    <button type="button" id="langEn" class="on" aria-pressed="true">EN</button>
-    <span class="sep">/</span>
-    <button type="button" id="langZh" aria-pressed="false">繁體</button>
-   </div>
    <a class="head-cta" href="#contact" data-i18n="navCta">Start a Project</a>
    <button id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileNav">
     <svg viewBox="0 0 26 26" aria-hidden="true"><path d="M3 8h20M3 13h20M3 18h13" stroke="currentColor" stroke-width="1.5"/></svg>
@@ -447,7 +446,7 @@ footer h4{font-size:11.5px;font-weight:500;letter-spacing:.32em;text-transform:u
   <div class="hero-in">
    <p class="eyebrow on-dark" data-i18n="heroEyebrow">Logan Solaman · The Store Architect</p>
    <h1 data-i18n="heroTitle">Stores don’t grow<br>by accident.</h1>
-   <p class="sub" data-i18n="heroSub">Shopify systems built the way an architect builds load-bearing walls — storefront engineering, custom applications, technical SEO and growth operations, measured in weeks, not vibes.</p>
+   <p class="sub" data-i18n="heroSub">Shopify systems for brands worldwide, built the way an architect builds load-bearing walls — storefront engineering, custom applications, technical SEO and growth operations, measured in weeks, not vibes.</p>
    <div class="hero-ctas">
     <a class="btn solid-light" href="#contact" data-i18n="heroCta1">Start a Project</a>
     <a class="btn line-light" href="#work" data-i18n="heroCta2">View Selected Work</a>
@@ -482,8 +481,8 @@ footer h4{font-size:11.5px;font-weight:500;letter-spacing:.32em;text-transform:u
     <div class="fact"><span class="fk" data-i18n="factYearsK">Experience</span><span class="fv" data-i18n="factYearsV">Ten years</span></div>
     <div class="fact"><span class="fk" data-i18n="factSystemsK">Systems Built</span><span class="fv" data-i18n="factSystemsV">18 in the archive</span></div>
     <div class="fact"><span class="fk" data-i18n="factToolsK">Merchant Tools</span><span class="fv" data-i18n="factToolsV">50, free to use</span></div>
-    <div class="fact"><span class="fk" data-i18n="factLangK">Languages</span><span class="fv">English · 繁體中文</span></div>
-    <div class="fact"><span class="fk" data-i18n="factWhereK">Working</span><span class="fv" data-i18n="factWhereV">Globally, from Hong Kong</span></div>
+    <div class="fact"><span class="fk" data-i18n="factReachK">Reach</span><span class="fv" data-i18n="factReachV">Brands worldwide</span></div>
+    <div class="fact"><span class="fk" data-i18n="factWhereK">Working</span><span class="fv" data-i18n="factWhereV">Worldwide, remote-first</span></div>
     <div class="fact"><span class="fk">Email</span><a class="fv" href="mailto:hello@logansolaman.com">hello@logansolaman.com</a></div>
     <div class="fact"><span class="fk">WhatsApp</span><a class="fv" href="https://wa.me/85255664977" target="_blank" rel="noopener">+852 5566 4977</a></div>
    </aside>
@@ -499,7 +498,7 @@ footer h4{font-size:11.5px;font-weight:500;letter-spacing:.32em;text-transform:u
   </div>
   <div class="filters" id="workFilters" role="group" aria-label="Filter work by category"></div>
   <div class="work-grid" id="workGrid"></div>
-  <p class="work-note reveal" data-i18n="workNote">Case files open on logansolaman.com, where each project is documented in full.</p>
+  <p class="work-note reveal" data-i18n="workNote">Screenshots are of the actual sites; projects without a public screenshot are labelled as such. Case files open on logansolaman.com, where each project is documented in full.</p>
  </div></section>
 
  <!-- ================= SERVICES ================= -->
@@ -547,7 +546,7 @@ footer h4{font-size:11.5px;font-weight:500;letter-spacing:.32em;text-transform:u
    <h2 data-i18n="voicesTitle">What operators<br>actually said.</h2>
   </div>
   <div class="quotes reveal" id="quotes"></div>
-  <p class="quotes-note reveal" data-i18n="voicesNote">Verbatim excerpts from client WhatsApp threads, reproduced as written; English lines are labelled translations. No star ratings or aggregate scores are claimed.</p>
+  <p class="quotes-note reveal" data-i18n="voicesNote">Excerpts from client WhatsApp threads, shown in English. No star ratings or aggregate scores are claimed.</p>
  </div></section>
 
  <!-- ================= FAQ ================= -->
@@ -569,7 +568,7 @@ footer h4{font-size:11.5px;font-weight:500;letter-spacing:.32em;text-transform:u
     <div class="c-rows">
      <div class="c-row"><span class="ck">Email</span><a class="cv" href="mailto:hello@logansolaman.com">hello@logansolaman.com</a></div>
      <div class="c-row"><span class="ck">WhatsApp</span><a class="cv" href="https://wa.me/85255664977" target="_blank" rel="noopener">+852 5566 4977</a></div>
-     <div class="c-row"><span class="ck" data-i18n="contactLangK">Languages</span><span class="cv">English · 繁體中文</span></div>
+     <div class="c-row"><span class="ck" data-i18n="contactReachK">Working</span><span class="cv" data-i18n="contactReachV">Worldwide · Remote-first</span></div>
     </div>
    </div>
    <form id="contactForm" novalidate>
@@ -612,7 +611,7 @@ footer h4{font-size:11.5px;font-weight:500;letter-spacing:.32em;text-transform:u
   <div class="foot-grid">
    <div class="foot-brand">
     <span class="b1">LOGAN</span><span class="b2">Solaman</span>
-    <p data-i18n="footTag">The Store Architect. Shopify systems built to last — established 2016, working globally in English and Traditional Chinese.</p>
+    <p data-i18n="footTag">The Store Architect. Shopify systems built to last — established 2016, working remotely with brands worldwide.</p>
    </div>
    <div>
     <h4 data-i18n="footExplore">Explore</h4>
@@ -647,264 +646,222 @@ function $(s,r){return (r||document).querySelector(s)}
 function $$(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))}
 function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;")}
 var reduced=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-var LANG="en";
-function t(o){return (o&&typeof o==="object")?(o[LANG]||o.en):o}
+function t(o){return (o&&typeof o==="object")?o.en:o}
 
 /* ================= DATA — real projects, services, tools ================= */
 var CATS=[
- {id:"all",en:"All Work",zh:"全部作品"},
- {id:"OUTDOOR",en:"Outdoor",zh:"戶外"},
- {id:"LUXURY",en:"Luxury",zh:"奢華"},
- {id:"COMMERCE",en:"Commerce",zh:"商務"},
- {id:"SERVICE",en:"Service",zh:"服務"},
- {id:"CRAFT",en:"Craft",zh:"工藝"}
+ {id:"all",en:"All Work"},
+ {id:"OUTDOOR",en:"Outdoor"},
+ {id:"LUXURY",en:"Luxury"},
+ {id:"COMMERCE",en:"Commerce"},
+ {id:"SERVICE",en:"Service"},
+ {id:"CRAFT",en:"Craft"}
 ];
-var TONES={OUTDOOR:["#DCE3D6","#5E7263"],LUXURY:["#E9E1D1","#122840"],
- COMMERCE:["#DDE4EA","#3E5A76"],SERVICE:["#E2E8E1","#4C6154"],CRAFT:["#EBDFD3","#8A6A4E"]};
+/* Screenshots of the actual sites, copied from logansolaman.com/assets/cases/
+   into assets/cases/ so this page is self-contained. Cases 4, 5 and 15 have
+   no public screenshot on the live site (in progress / internal system),
+   so they carry an honest labelled plate instead of a fake screenshot. */
+var NO_SHOT={4:true,5:true,15:true};
 var CASES=[
- {n:1,name:"ALPAKA GEAR HK",type:"OUTDOOR",market:{en:"Hong Kong",zh:"香港"},status:"live",stack:"Shopify",
-  line:{en:"The Hong Kong flagship — a full sling and backpack catalog, with durability and comfort specs that read clearly.",
-        zh:"香港旗艦店——完整的斜孭袋與背包目錄，耐用與舒適規格清晰易讀。"}},
- {n:2,name:"SUUNTO HK",type:"OUTDOOR",market:{en:"Hong Kong",zh:"香港"},status:"live",stack:"Shopify · Localisation",
-  line:{en:"The official Hong Kong storefront for precision instruments, localised without diluting the global brand.",
-        zh:"精密儀器的香港官方商店，在地化之餘不稀釋全球品牌標準。"}},
- {n:3,name:"KAVU HK",type:"OUTDOOR",market:{en:"Hong Kong",zh:"香港"},status:"live",stack:"Shopify · Localisation",
-  line:{en:"A playful Seattle outdoor voice, carried intact into the Hong Kong market.",
-        zh:"西雅圖戶外品牌的活潑聲線，完整帶進香港市場。"}},
- {n:4,name:"DOD CAMP HK",type:"OUTDOOR",market:{en:"Hong Kong",zh:"香港"},status:"progress",stack:"Shopify",
-  line:{en:"A Japanese camp brand’s first push into Hong Kong — the system is currently under construction.",
-        zh:"日本露營品牌首次進軍香港——系統正在建設中。"}},
- {n:5,name:"RAB EQUIPMENT HK",type:"OUTDOOR",market:{en:"Hong Kong",zh:"香港"},status:"progress",stack:"Shopify",
-  line:{en:"Alpine-grade spec density, kept readable. The Hong Kong storefront is being wired now.",
-        zh:"登山級規格密度，保持易讀。香港商店正在接線中。"}},
- {n:6,name:"HELIUM WATCHES",type:"LUXURY",market:{en:"Global",zh:"全球"},status:"live",stack:"Shopify · Multi-currency · Multilingual",
-  line:{en:"The global flagship — limited-edition theatre sold across currencies and languages, drop-ready.",
-        zh:"全球旗艦店——限量版的舞台感，跨貨幣、跨語言銷售，隨時迎接發售。"}},
- {n:7,name:"NATACHA VAN",type:"LUXURY",market:{en:"Global",zh:"全球"},status:"live",stack:"Shopify · Liquid",
-  line:{en:"A luxury storefront in custom Liquid — heavy brand weight, light pages.",
-        zh:"以自訂 Liquid 打造的奢華商店——品牌份量重，頁面卻輕盈。"}},
- {n:8,name:"KB FINE ART GALLERY",type:"CRAFT",market:{en:"Global",zh:"全球"},status:"live",stack:"Shopify",
-  line:{en:"A museum-grade storefront that gets out of the art’s way — the work is the loudest element on every page.",
-        zh:"博物館級的商店，主動退開——讓作品成為每一頁最響亮的元素。"}},
- {n:9,name:"TWO MORE GLASSES",type:"LUXURY",market:{en:"Global",zh:"全球"},status:"live",stack:"Shopify · Four locales",
-  line:{en:"A deep wine catalog — Bordeaux, Burgundy, Champagne — navigated region by region across four locales.",
-        zh:"深厚的葡萄酒目錄——波爾多、勃艮第、香檳——按產區導覽，橫跨四個語言地區。"}},
- {n:10,name:"INHERE",type:"COMMERCE",market:{en:"Hong Kong",zh:"香港"},status:"live",stack:"Shopify · O2O · Payments",
-  line:{en:"An O2O system: physical racks and a digital cart, with memberships, payments and delivery synced.",
-        zh:"O2O 系統：實體貨架與數碼購物車之間，會員、付款與配送全面同步。"}},
- {n:11,name:"PRODUCTPRO 百得好",type:"COMMERCE",market:{en:"Hong Kong",zh:"香港"},status:"live",stack:"Shopify · SEO · Logistics",
-  line:{en:"Roughly 1,000 SKUs restructured — catalog, logistics wiring and technical SEO.",
-        zh:"約一千個 SKU 重整——目錄結構、物流接線與技術 SEO。"}},
- {n:12,name:"TOPICKSTORE",type:"COMMERCE",market:{en:"Hong Kong",zh:"香港"},status:"live",stack:"Shopify · Sourcing",
-  line:{en:"Proxy-buying from the US, UK, Japan and Korea — trust machinery, sourcing flows and clear shipping tiers.",
-        zh:"代購美國、英國、日本與韓國商品——信任機制、採購流程與清晰的運費分級。"}},
- {n:13,name:"INFINITY LEARNING",type:"SERVICE",market:{en:"Australia",zh:"澳洲"},status:"live",stack:"Shopify · Bookings",
-  line:{en:"A tuition bookings storefront that earns parents’ trust within one scroll.",
-        zh:"補習預約商店，在一次捲動之內贏得家長信任。"}},
- {n:14,name:"FONOCO AUDIO",type:"COMMERCE",market:{en:"Taiwan · Canada · US",zh:"台灣 · 加拿大 · 美國"},status:"live",stack:"Shopify · Multi-currency",
-  line:{en:"One catalog, three markets — multi-currency routing across Taiwan, Canada and the US.",
-        zh:"一個目錄，三個市場——台灣、加拿大與美國之間的多貨幣路由。"}},
- {n:15,name:"HKU PRESS — POS",type:"COMMERCE",market:{en:"Hong Kong",zh:"香港"},status:"internal",stack:"Custom POS · Inventory sync",
-  line:{en:"A custom point-of-sale system syncing counter sales with inventory — built because the standard tool fell short.",
-        zh:"自訂銷售點系統，同步櫃檯銷售與庫存——因為標準工具不夠用而誕生。"}},
- {n:16,name:"CHI WAI STUDIO",type:"CRAFT",market:{en:"Hong Kong",zh:"香港"},status:"live",stack:"Shopify",
-  line:{en:"An image-first digital gallery for a lifetime of paintings and exhibitions.",
-        zh:"以影像為先的數碼畫廊，承載一生的畫作與展覽。"}},
- {n:17,name:"MASTER PEST HK",type:"SERVICE",market:{en:"Hong Kong",zh:"香港"},status:"live",stack:"Shopify · Bookings",
-  line:{en:"A service and booking system with trust-building education — confidence lands before the call.",
-        zh:"服務與預約系統，附建立信任的教育內容——在致電之前，信心先到。"}},
- {n:18,name:"CHA CHA BANG",type:"CRAFT",market:{en:"Hong Kong",zh:"香港"},status:"live",stack:"Shopify · Dawn · i18n",
-  line:{en:"A wholesale oolong storefront with estate provenance and certificates, in a playful identity.",
-        zh:"批發烏龍茶商店，附茶園來源與證書，身份活潑而不失格調。"}}
+ {n:1,name:"ALPAKA GEAR",type:"OUTDOOR",market:{en:"Flagship Store"},status:"live",stack:"Shopify",
+  line:{en:"A flagship store — a full sling and backpack catalog, with durability and comfort specs that read clearly."}},
+ {n:2,name:"SUUNTO",type:"OUTDOOR",market:{en:"Official Store"},status:"live",stack:"Shopify · Localisation",
+  line:{en:"The official storefront for precision instruments, localised for its market without diluting the global brand."}},
+ {n:3,name:"KAVU",type:"OUTDOOR",market:{en:"Official Store"},status:"live",stack:"Shopify · Localisation",
+  line:{en:"A playful Seattle outdoor voice, carried intact into a new regional market."}},
+ {n:4,name:"DOD CAMP",type:"OUTDOOR",market:{en:"New Market Entry"},status:"progress",stack:"Shopify",
+  line:{en:"A Japanese camp brand’s entry into a new market — the system is currently under construction."}},
+ {n:5,name:"RAB EQUIPMENT",type:"OUTDOOR",market:{en:"New Storefront"},status:"progress",stack:"Shopify",
+  line:{en:"Alpine-grade spec density, kept readable. The new storefront is being wired now."}},
+ {n:6,name:"HELIUM WATCHES",type:"LUXURY",market:{en:"Global"},status:"live",stack:"Shopify · Multi-currency · Multilingual",
+  line:{en:"The global flagship — limited-edition theatre sold across currencies and languages, drop-ready."}},
+ {n:7,name:"NATACHA VAN",type:"LUXURY",market:{en:"Global"},status:"live",stack:"Shopify · Liquid",
+  line:{en:"A luxury storefront in custom Liquid — heavy brand weight, light pages."}},
+ {n:8,name:"KB FINE ART GALLERY",type:"CRAFT",market:{en:"Global"},status:"live",stack:"Shopify",
+  line:{en:"A museum-grade storefront that gets out of the art’s way — the work is the loudest element on every page."}},
+ {n:9,name:"TWO MORE GLASSES",type:"LUXURY",market:{en:"Global"},status:"live",stack:"Shopify · Four locales",
+  line:{en:"A deep wine catalog — Bordeaux, Burgundy, Champagne — navigated region by region across four locales."}},
+ {n:10,name:"INHERE",type:"COMMERCE",market:{en:"O2O Retail"},status:"live",stack:"Shopify · O2O · Payments",
+  line:{en:"An O2O system: physical racks and a digital cart, with memberships, payments and delivery synced."}},
+ {n:11,name:"PRODUCTPRO",type:"COMMERCE",market:{en:"Online Store"},status:"live",stack:"Shopify · SEO · Logistics",
+  line:{en:"Roughly 1,000 SKUs restructured — catalog, logistics wiring and technical SEO."}},
+ {n:12,name:"TOPICKSTORE",type:"COMMERCE",market:{en:"Cross-Border Sourcing"},status:"live",stack:"Shopify · Sourcing",
+  line:{en:"Proxy-buying from the US, UK, Japan and Korea — trust machinery, sourcing flows and clear shipping tiers."}},
+ {n:13,name:"INFINITY LEARNING",type:"SERVICE",market:{en:"Australia"},status:"live",stack:"Shopify · Bookings",
+  line:{en:"A tuition bookings storefront that earns parents’ trust within one scroll."}},
+ {n:14,name:"FONOCO AUDIO",type:"COMMERCE",market:{en:"Taiwan · Canada · US"},status:"live",stack:"Shopify · Multi-currency",
+  line:{en:"One catalog, three markets — multi-currency routing across Taiwan, Canada and the US."}},
+ {n:15,name:"UNIVERSITY PRESS — POS",type:"COMMERCE",market:{en:"Internal System"},status:"internal",stack:"Custom POS · Inventory sync",
+  line:{en:"A custom point-of-sale system syncing counter sales with inventory — built because the standard tool fell short."}},
+ {n:16,name:"CHI WAI STUDIO",type:"CRAFT",market:{en:"Artist Studio"},status:"live",stack:"Shopify",
+  line:{en:"An image-first digital gallery for a lifetime of paintings and exhibitions."}},
+ {n:17,name:"MASTER PEST",type:"SERVICE",market:{en:"Service Bookings"},status:"live",stack:"Shopify · Bookings",
+  line:{en:"A service and booking system with trust-building education — confidence lands before the call."}},
+ {n:18,name:"CHA CHA BANG",type:"CRAFT",market:{en:"Wholesale"},status:"live",stack:"Shopify · Dawn · i18n",
+  line:{en:"A wholesale oolong storefront with estate provenance and certificates, in a playful identity."}}
 ];
 CASES.forEach(function(c){
  c.url="https://logansolaman.com/cases/case"+String(c.n).padStart(2,"0")+"/";
 });
-var STATUS={live:{en:"Live",zh:"已上線"},progress:{en:"In Progress",zh:"進行中"},
- internal:{en:"Live · Internal",zh:"已上線 · 內部系統"}};
+var STATUS={live:{en:"Live"},progress:{en:"In Progress"},
+ internal:{en:"Live · Internal"}};
 
 var SERVICES=[
- {name:{en:"Storefront Engineering",zh:"商店工程"},
-  desc:{en:"Full Shopify builds from blank repository to launch day. Custom architecture tuned to your brand and your traffic — not a theme with a logo placed on it.",
-        zh:"由空白儲存庫到上線日，完整的 Shopify 建置。按你的品牌與流量度身訂造的架構——不是把標誌貼上主題。"}},
- {name:{en:"Theme Customization",zh:"主題客製化"},
-  desc:{en:"Off-the-shelf themes are starting points, not destinations. Deep Liquid and JavaScript customization that keeps the upgrade path clean.",
-        zh:"現成主題是起點，不是終點。深入的 Liquid 與 JavaScript 客製化，同時保持升級路徑乾淨。"}},
- {name:{en:"App & System Development",zh:"應用與系統開發"},
-  desc:{en:"When no application exists, I build the one your store needs — private apps, checkout extensions and integrations that earn their monthly cost.",
-        zh:"當現成的應用不存在，我就為你的商店建造所需的那一個——私人應用、結帳擴充與值得其月費的整合。"}},
- {name:{en:"SEO & Velocity",zh:"SEO 與速度"},
-  desc:{en:"Technical SEO built into the structure: Core Web Vitals, schema and international routing. Rank because the machine deserves to.",
-        zh:"技術 SEO 建入結構之中：Core Web Vitals、結構化資料與國際路由。排名，因為這台機器值得。"}},
- {name:{en:"Growth Operations",zh:"增長營運"},
-  desc:{en:"Conversion systems after launch: CRO, analytics, A/B discipline and retention flows. The store is never finished — it compounds.",
-        zh:"上線後的轉化系統：CRO、分析、A/B 紀律與留存流程。商店永遠不會完成——它會複利增長。"}}
+ {name:{en:"Storefront Engineering"},
+  desc:{en:"Full Shopify builds from blank repository to launch day. Custom architecture tuned to your brand and your traffic — not a theme with a logo placed on it."}},
+ {name:{en:"Theme Customization"},
+  desc:{en:"Off-the-shelf themes are starting points, not destinations. Deep Liquid and JavaScript customization that keeps the upgrade path clean."}},
+ {name:{en:"App & System Development"},
+  desc:{en:"When no application exists, I build the one your store needs — private apps, checkout extensions and integrations that earn their monthly cost."}},
+ {name:{en:"SEO & Velocity"},
+  desc:{en:"Technical SEO built into the structure: Core Web Vitals, schema and international routing. Rank because the machine deserves to."}},
+ {name:{en:"Growth Operations"},
+  desc:{en:"Conversion systems after launch: CRO, analytics, A/B discipline and retention flows. The store is never finished — it compounds."}}
 ];
 var PROCESS=[
- {name:{en:"Listen",zh:"聆聽"},
-  desc:{en:"A free consult. I listen for the real constraint — it is rarely the one you think it is.",
-        zh:"免費諮詢。我聆聽真正的限制所在——它很少是你以為的那一個。"}},
- {name:{en:"Blueprint",zh:"藍圖"},
-  desc:{en:"A custom plan with scope, stack and numbers. You see the machine before we build it.",
-        zh:"度身訂造的計劃，列明範圍、技術與數字。在建造之前，你先看見整台機器。"}},
- {name:{en:"Launch & Tune",zh:"上線與調校"},
-  desc:{en:"We ship, then iterate. The system compounds from the first day of traffic.",
-        zh:"我們上線，然後迭代。系統由第一天流量開始複利增長。"}}
+ {name:{en:"Listen"},
+  desc:{en:"A free consult. I listen for the real constraint — it is rarely the one you think it is."}},
+ {name:{en:"Blueprint"},
+  desc:{en:"A custom plan with scope, stack and numbers. You see the machine before we build it."}},
+ {name:{en:"Launch & Tune"},
+  desc:{en:"We ship, then iterate. The system compounds from the first day of traffic."}}
 ];
 var PRICING=[
- {mode:{en:"Scoped Build",zh:"範圍建置"},amt:"HK$12,000",featured:false,
-  items:[{en:"Custom design",zh:"客製設計"},{en:"A custom application",zh:"一個自訂應用"},
-   {en:"Performance and SEO work",zh:"效能與 SEO 工作"},{en:"Thirty days of post-launch support",zh:"上線後三十天支援"}]},
- {mode:{en:"Custom Build",zh:"客製建置"},amt:"HK$38,000",plus:true,featured:true,
-  items:[{en:"Bespoke theme engineering",zh:"度身訂造的主題工程"},{en:"Integrations and custom systems",zh:"整合與自訂系統"},
-   {en:"The same work at established agencies runs to HK$150,000 and beyond",zh:"同等工作在成熟代理商收費達 HK$150,000 或以上"}]}
+ {mode:{en:"Scoped Build"},amt:"US$1,500",featured:false,
+  items:[{en:"Custom design"},{en:"A custom application"},
+   {en:"Performance and SEO work"},{en:"Thirty days of post-launch support"}]},
+ {mode:{en:"Custom Build"},amt:"US$4,900",plus:true,featured:true,
+  items:[{en:"Bespoke theme engineering"},{en:"Integrations and custom systems"},
+   {en:"The same work at established agencies runs to US$19,000 and beyond"}]}
 ];
 var TOOL_CATS=[
- {name:{en:"Catalog & Content",zh:"目錄與內容"},tools:["Product Title Generator","Product Description Writer","Image Alt Text Generator","Collection Page Copy","FAQ Generator","Blog Post Outline","Size Chart Builder","Bundle Name Generator","SKU Generator","Tag & Metafield Planner"]},
- {name:{en:"Pricing & Finance",zh:"定價與財務"},tools:["Margin Calculator","Discount Impact Calculator","Shipping Rate Estimator","Currency Converter","Break-Even Calculator","ROAS Calculator","LTV Calculator","AOV Booster Planner","Tax & Duty Estimator","Subscription Pricing Planner"]},
- {name:{en:"Marketing & SEO",zh:"營銷與 SEO"},tools:["Meta Title & Description","Keyword Density Checker","UTM Builder","Email Subject Line Generator","Ad Copy Generator","Social Caption Generator","Hashtag Generator","Landing Page Headline","Abandoned Cart Email","Review Request Email"]},
- {name:{en:"Operations & Logistics",zh:"營運與物流"},tools:["Inventory Reorder Calculator","Lead Time Calculator","Warehouse Pick List","Return Policy Generator","Shipping Policy Generator","Order Fulfilment Checklist","Supplier Email Template","Packaging Cost Calculator","Delivery Time Estimator","Stock Alert Planner"]},
- {name:{en:"Analytics & Utilities",zh:"分析與工具"},tools:["Conversion Rate Calculator","Traffic Value Calculator","Funnel Drop-Off Analyzer","Cohort Retention Calculator","QR Code Generator","Barcode Generator","Password Generator","Color Palette Generator","Lorem Ipsum Generator","URL Slug Generator"]}
+ {name:{en:"Catalog & Content"},tools:["Product Title Generator","Product Description Writer","Image Alt Text Generator","Collection Page Copy","FAQ Generator","Blog Post Outline","Size Chart Builder","Bundle Name Generator","SKU Generator","Tag & Metafield Planner"]},
+ {name:{en:"Pricing & Finance"},tools:["Margin Calculator","Discount Impact Calculator","Shipping Rate Estimator","Currency Converter","Break-Even Calculator","ROAS Calculator","LTV Calculator","AOV Booster Planner","Tax & Duty Estimator","Subscription Pricing Planner"]},
+ {name:{en:"Marketing & SEO"},tools:["Meta Title & Description","Keyword Density Checker","UTM Builder","Email Subject Line Generator","Ad Copy Generator","Social Caption Generator","Hashtag Generator","Landing Page Headline","Abandoned Cart Email","Review Request Email"]},
+ {name:{en:"Operations & Logistics"},tools:["Inventory Reorder Calculator","Lead Time Calculator","Warehouse Pick List","Return Policy Generator","Shipping Policy Generator","Order Fulfilment Checklist","Supplier Email Template","Packaging Cost Calculator","Delivery Time Estimator","Stock Alert Planner"]},
+ {name:{en:"Analytics & Utilities"},tools:["Conversion Rate Calculator","Traffic Value Calculator","Funnel Drop-Off Analyzer","Cohort Retention Calculator","QR Code Generator","Barcode Generator","Password Generator","Color Palette Generator","Lorem Ipsum Generator","URL Slug Generator"]}
 ];
 var QUOTES=[
- {q:"「網站暫時公開run左一星期多啲 所有嘢都好順利！非常感激你！！🥹🥹🙏」",
-  en:"“The site has been live for just over a week and everything is running smoothly. Very grateful to you!! 🥹🥹🙏”",
-  who:{en:"Anthony Wong · Topick Store HK · Shopify Build · 2026",zh:"Anthony Wong · Topick Store HK · Shopify 建置 · 2026"}},
- {q:"「Wow😱完全做到一樣咁 超勁！！」",
-  en:"“Wow😱 You made it exactly the same. Incredible!!”",
-  who:{en:"Anthony Wong · Topick Store HK · On the First Demo · 2026",zh:"Anthony Wong · Topick Store HK · 首次示範時 · 2026"}},
- {q:"「宜家Shopify gen 更準確」",
-  en:"“The reports Shopify generates are more accurate now.”",
-  who:{en:"Jetty Cheung · HKU Press · Replaced Handwritten Book-Fair Sales Reports · 2026",
-       zh:"Jetty Cheung · 香港大學出版社 · 取代手寫書展銷售報告 · 2026"}}
+ {q:"“The site has been live for just over a week and everything is running smoothly. Very grateful to you!!”",
+  who:{en:"Anthony Wong · Topick Store · Shopify Build · 2026"}},
+ {q:"“Wow — you made it exactly the same. Incredible!!”",
+  who:{en:"Anthony Wong · Topick Store · On the First Demo · 2026"}},
+ {q:"“The reports Shopify generates are more accurate now.”",
+  who:{en:"Jetty Cheung · University Press · Replaced Handwritten Book-Fair Sales Reports · 2026"}}
 ];
 var FAQ=[
- {q:{en:"What do you actually do?",zh:"你實際上做甚麼？"},
-  a:{en:"Operator and engineer in one: Shopify storefront engineering, theme customization, custom applications, technical SEO and growth operations — ten years, and eighteen systems in the archive.",
-     zh:"營運者與工程師合而為一：Shopify 商店工程、主題客製化、自訂應用、技術 SEO 與增長營運——十年經驗，檔案中有十八個系統。"}},
- {q:{en:"Is this just a theme with a logo?",zh:"這只是把標誌貼上主題嗎？"},
-  a:{en:"No. Full builds from blank repository to launch day, with custom architecture tuned to your brand and traffic. Themes are starting points, not destinations.",
-     zh:"不是。由空白儲存庫到上線日的完整建置，架構按你的品牌與流量度身訂造。主題是起點，不是終點。"}},
- {q:{en:"How much does a build cost?",zh:"建置需要多少費用？"},
-  a:{en:"A tightly scoped storefront has been delivered at HK$12,000; custom builds run from about HK$38,000, where agency starter-tier work begins, to HK$150,000 and beyond at established agencies. These are benchmarks, not a fixed quote — your number is confirmed in a written blueprint.",
-     zh:"範圍明確的商店曾以 HK$12,000 交付；客製建置由約 HK$38,000 起——那是代理商入門級工作的起點——在成熟代理商可達 HK$150,000 或以上。這些是基準，不是固定報價——你的數字會在書面藍圖中確認。"}},
- {q:{en:"How long will it take?",zh:"需要多長時間？"},
-  a:{en:"About two weeks from design sign-off for a scoped build; four to eight weeks for a customised theme with content and QA.",
-     zh:"範圍建置由設計確認起約兩星期；客製主題連內容與品質檢查需四至八星期。"}},
- {q:{en:"Can you work in Traditional Chinese?",zh:"你能以繁體中文工作嗎？"},
-  a:{en:"Yes — Traditional Chinese storefronts are part of the practice, alongside English. Bilingual builds and international routing included.",
-     zh:"可以——繁體中文商店是實務的一部分，與英文並行。包括雙語建置與國際路由。"}},
- {q:{en:"What happens after launch?",zh:"上線之後會怎樣？"},
-  a:{en:"We ship, then tune: CRO, analytics, A/B discipline and retention flows. The store is never finished — it compounds.",
-     zh:"我們上線，然後調校：CRO、分析、A/B 紀律與留存流程。商店永遠不會完成——它會複利增長。"}}
+ {q:{en:"What do you actually do?"},
+  a:{en:"Operator and engineer in one: Shopify storefront engineering, theme customization, custom applications, technical SEO and growth operations — ten years, and eighteen systems in the archive."}},
+ {q:{en:"Is this just a theme with a logo?"},
+  a:{en:"No. Full builds from blank repository to launch day, with custom architecture tuned to your brand and traffic. Themes are starting points, not destinations."}},
+ {q:{en:"How much does a build cost?"},
+  a:{en:"A tightly scoped storefront has been delivered at US$1,500; custom builds run from about US$4,900, where agency starter-tier work begins, to US$19,000 and beyond at established agencies. These are benchmarks, not a fixed quote — your number is confirmed in a written blueprint."}},
+ {q:{en:"How long will it take?"},
+  a:{en:"About two weeks from design sign-off for a scoped build; four to eight weeks for a customised theme with content and QA."}},
+ {q:{en:"Do you work with brands worldwide?"},
+  a:{en:"Yes — I work remotely with brands worldwide, from first consult to launch and beyond. Multi-currency, multilingual and international routing are part of the practice."}},
+ {q:{en:"What happens after launch?"},
+  a:{en:"We ship, then tune: CRO, analytics, A/B discipline and retention flows. The store is never finished — it compounds."}}
 ];
 var BUDGETS=[
- {v:"",en:"Choose a range…",zh:"選擇範圍…"},
- {v:"Around HK$12,000 — scoped build",en:"Around HK$12,000 — scoped build",zh:"約 HK$12,000——範圍建置"},
- {v:"HK$38,000+ — custom build",en:"HK$38,000+ — custom build",zh:"HK$38,000+——客製建置"},
- {v:"Not sure — please advise",en:"Not sure — please advise",zh:"不確定——請給我意見"}
+ {v:"",en:"Choose a range…"},
+ {v:"Around US$1,500 — scoped build",en:"Around US$1,500 — scoped build"},
+ {v:"US$4,900+ — custom build",en:"US$4,900+ — custom build"},
+ {v:"Not sure — please advise",en:"Not sure — please advise"}
 ];
 var NEEDS=[
- {v:"New Shopify build",en:"New Shopify build",zh:"全新 Shopify 建置"},
- {v:"Theme customization",en:"Theme customization",zh:"主題客製化"},
- {v:"Custom app / integration",en:"Custom app / integration",zh:"自訂應用／整合"},
- {v:"SEO & speed",en:"SEO & speed",zh:"SEO 與速度"},
- {v:"Growth operations",en:"Growth operations",zh:"增長營運"},
- {v:"Not sure — please advise",en:"Not sure — please advise",zh:"不確定——請給我意見"}
+ {v:"New Shopify build",en:"New Shopify build"},
+ {v:"Theme customization",en:"Theme customization"},
+ {v:"Custom app / integration",en:"Custom app / integration"},
+ {v:"SEO & speed",en:"SEO & speed"},
+ {v:"Growth operations",en:"Growth operations"},
+ {v:"Not sure — please advise",en:"Not sure — please advise"}
 ];
 
 /* ================= I18N — page chrome ================= */
 var I18N={
- skip:{en:"Skip to selected work",zh:"跳至精選作品"},
- navAbout:{en:"About",zh:"關於"},navWork:{en:"Work",zh:"作品"},
- navServices:{en:"Services",zh:"服務"},navPricing:{en:"Pricing",zh:"收費"},
- navTools:{en:"Tools",zh:"工具"},navFaq:{en:"Questions",zh:"常見問題"},
- navCta:{en:"Start a Project",zh:"開展項目"},
- heroEyebrow:{en:"Logan Solaman · The Store Architect",zh:"Logan Solaman · 商店建築師"},
- heroTitle:{en:"Stores don’t grow<br>by accident.",zh:"商店的成長，<br>從來不是偶然。"},
- heroSub:{en:"Shopify systems built the way an architect builds load-bearing walls — storefront engineering, custom applications, technical SEO and growth operations, measured in weeks, not vibes.",
-  zh:"以建築師建造承重牆的方式建造 Shopify 系統——商店工程、自訂應用、技術 SEO 與增長營運，以星期量度，不憑感覺。"},
- heroCta1:{en:"Start a Project",zh:"開展項目"},
- heroCta2:{en:"View Selected Work",zh:"瀏覽精選作品"},
- scroll:{en:"Scroll",zh:"向下捲動"},
- stripK1:{en:"First Consult",zh:"首次諮詢"},stripV1:{en:"Free, no obligation",zh:"免費，無任何義務"},
- stripK2:{en:"Before We Build",zh:"建造之前"},stripV2:{en:"A written blueprint",zh:"一份書面藍圖"},
- stripK3:{en:"Response",zh:"回覆"},stripV3:{en:"Usually within one day",zh:"通常在一日內"},
- aboutEyebrow:{en:"About",zh:"關於"},
- aboutTitle:{en:"The operator and the engineer, in one person.",zh:"營運者與工程師，合而為一。"},
- aboutLede:{en:"For ten years I have done both jobs that usually fight each other: the operator chasing revenue, and the engineer chasing clean systems.",
-  zh:"十年來，我同時做著兩份通常互相拉扯的工作：追逐收入的營運者，與追求乾淨系統的工程師。"},
- aboutBody1:{en:"I build Shopify systems the way an architect builds load-bearing walls — theme engineering that survives updates, applications that earn their keep, SEO wired into the structure instead of painted on, and growth loops measured in weeks, not vibes.",
-  zh:"我以建築師建造承重牆的方式建造 Shopify 系統——經得起更新的主題工程、物有所值的應用、建入結構而非塗在表面的 SEO，以及以星期量度的增長循環。"},
- aboutBody2:{en:"If it can’t be measured, it doesn’t ship.",zh:"不能量度的，不會上線。"},
- factEstK:{en:"Established",zh:"創立"},factYearsK:{en:"Experience",zh:"經驗"},
- factYearsV:{en:"Ten years",zh:"十年"},
- factSystemsK:{en:"Systems Built",zh:"建成系統"},factSystemsV:{en:"18 in the archive",zh:"檔案中有 18 個"},
- factToolsK:{en:"Merchant Tools",zh:"商戶工具"},factToolsV:{en:"50, free to use",zh:"50 個，免費使用"},
- factLangK:{en:"Languages",zh:"語言"},
- factWhereK:{en:"Working",zh:"工作地點"},factWhereV:{en:"Globally, from Hong Kong",zh:"立足香港，服務全球"},
- workEyebrow:{en:"Selected Work",zh:"精選作品"},
- workTitle:{en:"Eighteen systems,<br>built to last.",zh:"十八個系統，<br>為長久而建。"},
- workSub:{en:"Sixteen live, two in progress. Each one a storefront, a system, or both — open any case to read the full story.",
-  zh:"十六個已上線，兩個進行中。每一個都是商店、系統，或兩者兼備——開啟任何案例，閱讀完整故事。"},
- workNote:{en:"Case files open on logansolaman.com, where each project is documented in full.",
-  zh:"案例檔案在 logansolaman.com 開啟，每個項目都有完整記錄。"},
- svcEyebrow:{en:"Services",zh:"服務"},
- svcTitle:{en:"What I build,<br>and how it holds up.",zh:"我建造甚麼，<br>以及它如何屹立。"},
- priceEyebrow:{en:"Pricing",zh:"收費"},
- priceTitle:{en:"Considered numbers,<br>confirmed in writing.",zh:"深思熟慮的數字，<br>以書面確認。"},
- timeAmt:{en:"Two to eight weeks",zh:"二至八星期"},
- timeTxt:{en:"— about two weeks from design sign-off for a scoped build; four to eight for a customised theme with content and QA.",
-  zh:"——範圍建置由設計確認起約兩星期；客製主題連內容與品質檢查需四至八星期。"},
- priceNote:{en:"These figures are benchmarks from delivered work, not a fixed quote. Every project is scoped in the free first consult and confirmed in a written blueprint before any code is written.",
-  zh:"這些數字來自已交付工作的基準，並非固定報價。每個項目都會在免費首次諮詢中界定範圍，並在寫下任何程式碼之前，以書面藍圖確認。"},
- toolsEyebrow:{en:"Free Merchant Tools",zh:"免費商戶工具"},
- toolsTitle:{en:"Fifty small instruments,<br>free to use.",zh:"五十件小儀器，<br>免費使用。"},
- toolsSub:{en:"Calculators, generators and planners for the daily work of running a store — no account, no charge.",
-  zh:"為經營商店的日常工作而設的計算器、生成器與規劃工具——無需帳戶，不收費用。"},
- toolsCta:{en:"Open the Tools",zh:"開啟工具"},
- voicesEyebrow:{en:"In Their Words",zh:"他們的話"},
- voicesTitle:{en:"What operators<br>actually said.",zh:"營運者<br>真正說過的話。"},
- voicesNote:{en:"Verbatim excerpts from client WhatsApp threads, reproduced as written; English lines are labelled translations. No star ratings or aggregate scores are claimed.",
-  zh:"節錄自客戶 WhatsApp 對話，原文照錄；英文為標明的譯文。不聲稱任何星級評分或綜合分數。"},
- faqEyebrow:{en:"Questions",zh:"常見問題"},
- faqTitle:{en:"Answered plainly.",zh:"坦白作答。"},
- contactEyebrow:{en:"Start a Project",zh:"開展項目"},
- contactTitle:{en:"Tell me about<br>your store.",zh:"告訴我<br>你的商店。"},
- contactLede:{en:"The first consult is free, with no obligation. You will receive a written blueprint before any build begins, and a reply usually within one day — worldwide.",
-  zh:"首次諮詢免費，無任何義務。在任何建置開始之前，你會收到一份書面藍圖；回覆通常在一日內——世界各地皆可。"},
- contactLangK:{en:"Languages",zh:"語言"},
- formName:{en:"Your Name",zh:"你的名字"},formNamePh:{en:"Your name",zh:"你的名字"},
- formStore:{en:"Your Store",zh:"你的商店"},
- formStorePh:{en:"mystore.com — or “not built yet”",zh:"mystore.com——或「尚未建立」"},
- formBudget:{en:"Budget",zh:"預算"},
- formNeed:{en:"What Your Store Needs",zh:"你的商店需要甚麼"},
- formMsg:{en:"About the Store",zh:"關於商店"},
- formMsgPh:{en:"What you sell, where it leaks, what winning looks like…",zh:"你賣甚麼、哪裡流失、成功是甚麼模樣……"},
- formSend:{en:"Send the Brief",zh:"寄出簡介"},
- formNote:{en:"Sending opens your email application with the brief addressed to hello@logansolaman.com — review it there, then press send.",
-  zh:"寄出時會開啟你的電郵應用程式，簡介已填好收件人 hello@logansolaman.com——在那裡檢查後再按寄出。"},
- footTag:{en:"The Store Architect. Shopify systems built to last — established 2016, working globally in English and Traditional Chinese.",
-  zh:"商店建築師。為長久而建的 Shopify 系統——2016 年創立，以英文與繁體中文服務全球。"},
- footExplore:{en:"Explore",zh:"瀏覽"},footContact:{en:"Contact",zh:"聯絡"},
- footBase:{en:"Stores don’t grow by accident.",zh:"商店的成長，從來不是偶然。"}
+ skip:{en:"Skip to selected work"},
+ navAbout:{en:"About"},navWork:{en:"Work"},
+ navServices:{en:"Services"},navPricing:{en:"Pricing"},
+ navTools:{en:"Tools"},navFaq:{en:"Questions"},
+ navCta:{en:"Start a Project"},
+ heroEyebrow:{en:"Logan Solaman · The Store Architect"},
+ heroTitle:{en:"Stores don’t grow<br>by accident."},
+ heroSub:{en:"Shopify systems for brands worldwide, built the way an architect builds load-bearing walls — storefront engineering, custom applications, technical SEO and growth operations, measured in weeks, not vibes."},
+ heroCta1:{en:"Start a Project"},
+ heroCta2:{en:"View Selected Work"},
+ scroll:{en:"Scroll"},
+ stripK1:{en:"First Consult"},stripV1:{en:"Free, no obligation"},
+ stripK2:{en:"Before We Build"},stripV2:{en:"A written blueprint"},
+ stripK3:{en:"Response"},stripV3:{en:"Usually within one day"},
+ aboutEyebrow:{en:"About"},
+ aboutTitle:{en:"The operator and the engineer, in one person."},
+ aboutLede:{en:"For ten years I have done both jobs that usually fight each other: the operator chasing revenue, and the engineer chasing clean systems."},
+ aboutBody1:{en:"I build Shopify systems the way an architect builds load-bearing walls — theme engineering that survives updates, applications that earn their keep, SEO wired into the structure instead of painted on, and growth loops measured in weeks, not vibes."},
+ aboutBody2:{en:"If it can’t be measured, it doesn’t ship."},
+ factEstK:{en:"Established"},factYearsK:{en:"Experience"},
+ factYearsV:{en:"Ten years"},
+ factSystemsK:{en:"Systems Built"},factSystemsV:{en:"18 in the archive"},
+ factToolsK:{en:"Merchant Tools"},factToolsV:{en:"50, free to use"},
+ factReachK:{en:"Reach"},factReachV:{en:"Brands worldwide"},
+ factWhereK:{en:"Working"},factWhereV:{en:"Worldwide, remote-first"},
+ workEyebrow:{en:"Selected Work"},
+ workTitle:{en:"Eighteen systems,<br>built to last."},
+ workSub:{en:"Sixteen live, two in progress. Each one a storefront, a system, or both — open any case to read the full story."},
+ workNote:{en:"Screenshots are of the actual sites; projects without a public screenshot are labelled as such. Case files open on logansolaman.com, where each project is documented in full."},
+ svcEyebrow:{en:"Services"},
+ svcTitle:{en:"What I build,<br>and how it holds up."},
+ priceEyebrow:{en:"Pricing"},
+ priceTitle:{en:"Considered numbers,<br>confirmed in writing."},
+ timeAmt:{en:"Two to eight weeks"},
+ timeTxt:{en:"— about two weeks from design sign-off for a scoped build; four to eight for a customised theme with content and QA."},
+ priceNote:{en:"These figures are benchmarks from delivered work, not a fixed quote. Every project is scoped in the free first consult and confirmed in a written blueprint before any code is written."},
+ toolsEyebrow:{en:"Free Merchant Tools"},
+ toolsTitle:{en:"Fifty small instruments,<br>free to use."},
+ toolsSub:{en:"Calculators, generators and planners for the daily work of running a store — no account, no charge."},
+ toolsCta:{en:"Open the Tools"},
+ voicesEyebrow:{en:"In Their Words"},
+ voicesTitle:{en:"What operators<br>actually said."},
+ voicesNote:{en:"Excerpts from client WhatsApp threads, shown in English. No star ratings or aggregate scores are claimed."},
+ faqEyebrow:{en:"Questions"},
+ faqTitle:{en:"Answered plainly."},
+ contactEyebrow:{en:"Start a Project"},
+ contactTitle:{en:"Tell me about<br>your store."},
+ contactLede:{en:"The first consult is free, with no obligation. You will receive a written blueprint before any build begins, and a reply usually within one day — worldwide."},
+ contactReachK:{en:"Working"},contactReachV:{en:"Worldwide · Remote-first"},
+ formName:{en:"Your Name"},formNamePh:{en:"Your name"},
+ formStore:{en:"Your Store"},
+ formStorePh:{en:"mystore.com — or “not built yet”"},
+ formBudget:{en:"Budget"},
+ formNeed:{en:"What Your Store Needs"},
+ formMsg:{en:"About the Store"},
+ formMsgPh:{en:"What you sell, where it leaks, what winning looks like…"},
+ formSend:{en:"Send the Brief"},
+ formNote:{en:"Sending opens your email application with the brief addressed to hello@logansolaman.com — review it there, then press send."},
+ footTag:{en:"The Store Architect. Shopify systems built to last — established 2016, working remotely with brands worldwide."},
+ footExplore:{en:"Explore"},footContact:{en:"Contact"},
+ footBase:{en:"Stores don’t grow by accident."}
 };
 
 /* ================= RENDER ================= */
 var activeFilter="all";
 function plate(c){
- var tone=TONES[c.type],mono=c.name.replace(/[^A-Z]/g,"").slice(0,2)||"LS";
  var num=String(c.n).padStart(2,"0");
- return '<svg viewBox="0 0 600 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true">'
-  +'<rect width="600" height="400" fill="'+tone[0]+'"/>'
-  +'<g stroke="'+tone[1]+'" stroke-opacity=".35"><path d="M0 332 H600"/><path d="M0 356 H600" stroke-opacity=".5"/></g>'
-  +'<path d="M215 400 V150 a85 85 0 0 1 170 0 V400 Z" fill="none" stroke="'+tone[1]+'" stroke-width="1.6"/>'
-  +'<path d="M245 400 V168 a55 55 0 0 1 110 0 V400 Z" fill="'+tone[1]+'" fill-opacity=".12"/>'
-  +'<circle cx="300" cy="118" r="30" fill="none" stroke="'+tone[1]+'" stroke-opacity=".55"/>'
-  +'<text x="300" y="268" text-anchor="middle" font-family="Cormorant Garamond,Georgia,serif" font-size="92" font-weight="500" fill="'+tone[1]+'" letter-spacing="6">'+mono+'</text>'
-  +'<text x="42" y="64" font-family="Jost,sans-serif" font-size="17" letter-spacing="5" fill="'+tone[1]+'" fill-opacity=".75">N° '+num+'</text>'
-  +'<text x="558" y="64" text-anchor="end" font-family="Jost,sans-serif" font-size="15" letter-spacing="4" fill="'+tone[1]+'" fill-opacity=".75">'+c.type+'</text>'
-  +'</svg>';
+ if(NO_SHOT[c.n]){
+  var internal=c.status==="internal";
+  var k=internal?"Internal System":"In Progress";
+  var line=internal
+   ?"No public screenshot — an internal point-of-sale system, not a public storefront."
+   :"No public screenshot yet — the storefront is under construction.";
+  return '<span class="plate no-shot" role="img" aria-label="'+esc(c.name)+' — '+esc(line)+'">'
+   +'<span class="ns-k">'+esc(k)+'</span>'
+   +'<span class="ns-name">'+esc(c.name)+'</span>'
+   +'<span class="ns-line">'+esc(line)+'</span>'
+   +'<span class="ns-rule" aria-hidden="true"></span></span>';
+ }
+ var alt=c.name+" — screenshot of the actual site";
+ return '<span class="plate"><img src="assets/cases/case'+num+'.webp" alt="'+esc(alt)+'"'
+  +' width="800" height="600" loading="lazy" decoding="async"></span>';
 }
 function renderWork(){
  $("#workFilters").innerHTML=CATS.map(function(cat){
@@ -918,14 +875,14 @@ function renderWork(){
  $("#workGrid").innerHTML=CASES.map(function(c){
   var show=activeFilter==="all"||activeFilter===c.type;
   return '<a class="case'+(show?"":" hide")+'" href="'+c.url+'" target="_blank" rel="noopener"'
-   +' aria-label="'+esc(c.name)+' — '+(LANG==="zh"?"開啟案例檔案":"open the case file")+'">'
-   +'<span class="plate">'+plate(c)+'</span>'
+   +' aria-label="'+esc(c.name)+' — open the case file">'
+   +plate(c)
    +'<span class="cbody">'
    +'<span class="meta">'+esc(t(catName[c.type]))+' · '+esc(t(c.market))+' · '+esc(t(STATUS[c.status]))+'</span>'
    +'<h3>'+esc(c.name)+'</h3>'
    +'<span class="line">'+esc(t(c.line))+'</span>'
    +'<span class="stack">'+esc(c.stack)+'</span>'
-   +'<span class="more">'+(LANG==="zh"?"閱讀案例":"Discover More")+' <span class="arr" aria-hidden="true">›</span></span>'
+   +'<span class="more">Discover More <span class="arr" aria-hidden="true">›</span></span>'
    +'</span></a>';
  }).join("");
 }
@@ -958,7 +915,7 @@ function renderServices(){
  }).join("");
  wireAcc($("#svcAcc"));
  $("#processRow").innerHTML=PROCESS.map(function(s,i){
-  return '<div class="step"><p class="no">'+(LANG==="zh"?"第":"Step ")+(i+1)+(LANG==="zh"?" 步":"")+'</p>'
+  return '<div class="step"><p class="no">Step '+(i+1)+'</p>'
    +'<h3>'+esc(t(s.name))+'</h3><p>'+esc(t(s.desc))+'</p></div>';
  }).join("");
 }
@@ -969,14 +926,14 @@ function renderPricing(){
    +'<p class="amt">'+p.amt+(p.plus?'<small> +</small>':"")+'</p>'
    +'<ul>'+p.items.map(function(it){return "<li>"+esc(t(it))+"</li>"}).join("")+'</ul>'
    +'<a class="btn '+(p.featured?"solid-light":"line")+'" href="#contact">'
-   +(LANG==="zh"?"開展項目":"Start a Project")+'</a></div>';
+   +"Start a Project"+'</a></div>';
  }).join("");
 }
 function renderTools(){
  $("#toolsAcc").innerHTML=TOOL_CATS.map(function(cat,i){
   var list="<ul>"+cat.tools.map(function(tool){return "<li>"+esc(tool)+"</li>"}).join("")+"</ul>"
    +'<p class="tools-link"><a class="more" href="https://logansolaman.com/tools/" target="_blank" rel="noopener">'
-   +(LANG==="zh"?"使用這些工具":"Use These Tools")+' <span class="arr" aria-hidden="true">›</span></a></p>';
+   +"Use These Tools"+' <span class="arr" aria-hidden="true">›</span></a></p>';
   return accItem(String(i+1).padStart(2,"0"),t(cat.name)+" · 10",list,i===0);
  }).join("");
  wireAcc($("#toolsAcc"));
@@ -984,7 +941,6 @@ function renderTools(){
 function renderQuotes(){
  $("#quotes").innerHTML=QUOTES.map(function(q){
   return '<div class="quote"><blockquote>'+esc(q.q)+'</blockquote>'
-   +(LANG==="en"?'<p class="en">EN (translation): '+esc(q.en)+'</p>':"")
    +'<p class="who">'+esc(t(q.who))+'</p></div>';
  }).join("");
 }
@@ -1001,24 +957,21 @@ function renderFormOptions(){
  n.innerHTML=NEEDS.map(function(o){
   return '<option value="'+esc(o.v)+'"'+(o.v===nv?" selected":"")+'>'+esc(t(o))+'</option>'}).join("");
 }
-function applyLang(){
- document.documentElement.lang=LANG==="zh"?"zh-Hant":"en";
+function applyCopy(){
  $$("[data-i18n]").forEach(function(el){
   var k=el.getAttribute("data-i18n");
-  if(I18N[k])el.innerHTML=I18N[k][LANG]||I18N[k].en;
+  if(I18N[k])el.innerHTML=I18N[k].en;
  });
  $$("[data-i18n-ph]").forEach(function(el){
   var k=el.getAttribute("data-i18n-ph");
-  if(I18N[k])el.placeholder=I18N[k][LANG]||I18N[k].en;
+  if(I18N[k])el.placeholder=I18N[k].en;
  });
- $("#langEn").classList.toggle("on",LANG==="en");
- $("#langZh").classList.toggle("on",LANG==="zh");
- $("#langEn").setAttribute("aria-pressed",LANG==="en"?"true":"false");
- $("#langZh").setAttribute("aria-pressed",LANG==="zh"?"true":"false");
+
+
+
  renderWork();renderServices();renderPricing();renderTools();renderQuotes();renderFaq();renderFormOptions();
 }
-$("#langEn").addEventListener("click",function(){if(LANG!=="en"){LANG="en";applyLang()}});
-$("#langZh").addEventListener("click",function(){if(LANG!=="zh"){LANG="zh";applyLang()}});
+
 
 /* ================= HEADER / MENU / REVEAL ================= */
 var header=$("#siteHeader");
@@ -1062,12 +1015,10 @@ $("#contactForm").addEventListener("submit",function(e){
   +msg+"\n";
  window.location.href="mailto:hello@logansolaman.com?subject="
   +encodeURIComponent(subject)+"&body="+encodeURIComponent(body);
- $("#formNote").textContent=LANG==="zh"
-  ?"你的電郵應用程式應該已開啟，簡介已填好——在那裡按寄出即可。如未開啟，請直接電郵 hello@logansolaman.com。"
-  :"Your email application should now be open with the brief filled in — press send there. If nothing opened, write to hello@logansolaman.com directly.";
+ $("#formNote").textContent="Your email application should now be open with the brief filled in — press send there. If nothing opened, write to hello@logansolaman.com directly.";
 });
 
-applyLang();
+applyCopy();
 </script>
 </body>
 </html>
