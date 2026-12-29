@@ -336,6 +336,41 @@ footer h4{font-size:11.5px;font-weight:500;letter-spacing:.32em;text-transform:u
  *,*::before,*::after{animation-duration:.001s!important;animation-iteration-count:1!important;transition-duration:.001s!important}
  .reveal{opacity:1;transform:none}
 }
+
+/* ===== 2026-12-29 refinement pass (19-repo skills) =====
+   spectral.js (build-time Kubelka-Munk mixes, shipped as variables):
+   navy #0D1E31 -> amber #B08D57 and navy -> cream palettes below. */
+:root{
+ --grey-2:#69727C;               /* unslop: was #8A9199, failed AA at small sizes */
+ --amber-ink:#86683C;            /* amber darkened for small text */
+ --dawn-1:#0D1E31;--dawn-2:#193142;--dawn-3:#3B5A54;--dawn-4:#6E7B59;--dawn-5:#9E8A58;--dawn-6:#B08D57;
+ --mist-1:#122840;--mist-2:#274969;--mist-3:#5986A3;--mist-4:#95BAC4;--mist-5:#CEDBD0;--mist-6:#EFE6D2;
+}
+.eyebrow{color:#5F6871}
+.acc-btn .no,.step .no,.case .plate.no-shot .ns-k{color:var(--amber-ink)}
+form input::placeholder,form textarea::placeholder{color:#7C858F}
+:focus-visible{outline:2px solid var(--amber-ink);outline-offset:3px}
+.hero-veil{background:linear-gradient(180deg,rgba(13,30,49,.30) 0%,rgba(13,30,49,.18) 42%,rgba(13,30,49,.52) 100%)}
+#heroSky{position:absolute;inset:0;width:100%;height:100%;opacity:.6;pointer-events:none}
+.price.featured{background:linear-gradient(165deg,var(--dawn-2) 0%,var(--navy) 55%,var(--dawn-1) 100%)}
+footer{background:var(--navy) url("assets/pattern.svg") repeat;background-size:576px}
+.foot-sig{margin-top:34px;width:168px;height:auto;opacity:.92}
+.rule-draw{height:1px;background:linear-gradient(90deg,transparent,var(--dawn-5),transparent);
+ max-width:1160px;margin:110px auto 0;transform-origin:center}
+/* hairline-style figure (adapted, vanilla) */
+.fig{margin-top:44px;border:1px solid var(--hair-warm);background:var(--white);padding:22px 22px 14px}
+.fig svg{width:100%;height:auto}
+.fig figcaption{display:flex;justify-content:space-between;gap:16px;margin-top:12px;
+ font-size:10.5px;font-weight:500;letter-spacing:.28em;text-transform:uppercase;color:var(--grey-2)}
+/* anatomy + dimensional figures */
+.machine{max-width:920px;margin:64px auto 0;border:1px solid var(--hair-warm);background:var(--white);padding:30px 30px 18px}
+.machine svg{width:100%;height:auto}
+.machine figcaption,.spec figcaption{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:14px;
+ font-size:10.5px;font-weight:500;letter-spacing:.28em;text-transform:uppercase;color:var(--grey-2)}
+.spec{max-width:920px;margin:56px auto 0;border:1px solid var(--hair);background:var(--white);padding:30px 30px 18px}
+.spec svg{width:100%;height:auto}
+@media(max-width:640px){.rule-draw{margin-top:80px}.machine,.spec{padding:20px 16px 14px}}
+@media (hover:none){.case:hover .plate img{transform:none}}
 </style>
 </head>
 <body>
@@ -442,7 +477,8 @@ footer h4{font-size:11.5px;font-weight:500;letter-spacing:.32em;text-transform:u
     <path d="M0 852 H1600"/><path d="M640 900 L760 852 M960 900 L840 852"/>
    </g>
   </svg>
-  <div class="hero-veil" aria-hidden="true"></div>
+  <canvas id="heroSky" aria-hidden="true"></canvas>
+   <div class="hero-veil" aria-hidden="true"></div>
   <div class="hero-in">
    <p class="eyebrow on-dark" data-i18n="heroEyebrow">Logan Solaman · The Store Architect</p>
    <h1 data-i18n="heroTitle">Stores don’t grow<br>by accident.</h1>
@@ -489,7 +525,8 @@ footer h4{font-size:11.5px;font-weight:500;letter-spacing:.32em;text-transform:u
   </div>
  </div></section>
 
- <!-- ================= WORK ================= -->
+ <div class="rule-draw" aria-hidden="true"></div>
+  <!-- ================= WORK ================= -->
  <section id="work"><div class="wrap">
   <div class="sec-head reveal">
    <p class="eyebrow" data-i18n="workEyebrow">Selected Work</p>
@@ -510,6 +547,47 @@ footer h4{font-size:11.5px;font-weight:500;letter-spacing:.32em;text-transform:u
   <div class="acc" id="svcAcc"></div>
 
   <div class="process reveal" id="processRow"></div>
+   <figure class="machine reveal" aria-label="Diagram of the working process as a machine">
+    <svg viewBox="0 0 880 330" role="img" aria-label="Isometric machine: listen, blueprint, launch and tune">
+     <defs><linearGradient id="machTop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#274969"/><stop offset="1" stop-color="#122840"/></linearGradient></defs>
+     <!-- base rail -->
+     <path d="M70 268 L440 330 L810 268 L440 206 Z" fill="#EFEAE0" stroke="#D8DDE3"/>
+     <path d="M70 268 L440 330 L810 268" fill="none" stroke="#B08D57" stroke-width="1.5"/>
+     <!-- three isometric blocks -->
+     <g stroke="#122840" stroke-width="1.4">
+      <path d="M150 150 L240 196 L240 268 L150 222 Z" fill="#FAF8F3"/>
+      <path d="M330 150 L240 196 L240 268 L330 222 Z" fill="#EFE6D2"/>
+      <path d="M150 150 L240 104 L330 150 L240 196 Z" fill="url(#machTop)"/>
+      <path d="M395 118 L485 164 L485 236 L395 190 Z" fill="#FAF8F3"/>
+      <path d="M575 118 L485 164 L485 236 L575 190 Z" fill="#EFE6D2"/>
+      <path d="M395 118 L485 72 L575 118 L485 164 Z" fill="url(#machTop)"/>
+      <path d="M640 150 L730 196 L730 268 L640 222 Z" fill="#FAF8F3"/>
+      <path d="M820 150 L730 196 L730 268 L820 222 Z" fill="#EFE6D2" transform="translate(-10,0)"/>
+      <path d="M640 150 L730 104 L820 150 L730 196 Z" fill="url(#machTop)" transform="translate(-10,0)"/>
+     </g>
+     <!-- flow pipe -->
+     <path d="M240 104 C 330 60, 400 60, 485 72 C 570 84, 640 84, 720 104" fill="none"
+       stroke="#B08D57" stroke-width="2" stroke-dasharray="5 6"/>
+     <circle cx="240" cy="104" r="5" fill="#B08D57"/><circle cx="485" cy="72" r="5" fill="#B08D57"/>
+     <circle cx="720" cy="104" r="5" fill="#B08D57"/>
+     <!-- gauge -->
+     <circle cx="485" cy="196" r="26" fill="#fff" stroke="#122840" stroke-width="1.4"/>
+     <path d="M485 196 L500 182" stroke="#86683C" stroke-width="2"/>
+     <circle cx="485" cy="196" r="3" fill="#122840"/>
+     <g font-family="Jost,sans-serif" font-size="12" letter-spacing="3" fill="#122840" text-anchor="middle">
+      <text x="240" y="300">01 · LISTEN</text>
+      <text x="485" y="268">02 · BLUEPRINT</text>
+      <text x="720" y="300">03 · LAUNCH &amp; TUNE</text>
+     </g>
+     <g font-family="Cormorant Garamond,serif" font-size="19" fill="#69727C" text-anchor="middle" font-style="italic">
+      <text x="240" y="86">the real constraint</text>
+      <text x="485" y="52">scope · stack · numbers</text>
+      <text x="720" y="86">compounds from day one</text>
+     </g>
+    </svg>
+    <figcaption><span>Fig. 02 — The Working Machine</span><span>Readout: measured, or it does not ship</span></figcaption>
+   </figure>
  </div></section>
 
  <!-- ================= PRICING ================= -->
@@ -519,6 +597,34 @@ footer h4{font-size:11.5px;font-weight:500;letter-spacing:.32em;text-transform:u
    <h2 data-i18n="priceTitle">Considered numbers,<br>confirmed in writing.</h2>
   </div>
   <div class="price-grid" id="priceGrid"></div>
+   <figure class="spec reveal" aria-label="Technical drawing of a scoped build">
+    <svg viewBox="0 0 880 300" role="img" aria-label="Monochrome dimensional drawing: scoped build, variables not invented numbers">
+     <g stroke="#122840" fill="none" stroke-width="1.2">
+      <rect x="240" y="60" width="400" height="170"/>
+      <rect x="240" y="60" width="400" height="34" stroke-dasharray="4 4"/>
+      <rect x="268" y="116" width="160" height="86"/>
+      <rect x="452" y="116" width="160" height="40"/>
+      <rect x="452" y="168" width="160" height="34" stroke-dasharray="4 4"/>
+      <!-- dimension lines -->
+      <path d="M240 262 H640 M240 254 V270 M640 254 V270"/>
+      <path d="M700 60 V230 M692 60 H708 M692 230 H708"/>
+      <path d="M268 116 V96 M428 116 V96 M268 102 H428"/>
+     </g>
+     <g font-family="Jost,sans-serif" font-size="11.5" letter-spacing="2.5" fill="#122840">
+      <text x="440" y="288" text-anchor="middle">W = SCOPE, CONFIRMED IN WRITING</text>
+      <text x="722" y="150">H = 2–8 WEEKS</text>
+      <text x="348" y="90" text-anchor="middle">R1</text>
+      <text x="262" y="52">BUILD-001 · SCOPED</text>
+      <text x="618" y="52" text-anchor="end">SCALE [TBD]</text>
+      <text x="284" y="150">STOREFRONT</text>
+      <text x="284" y="170" fill="#69727C">ENGINEERING</text>
+      <text x="468" y="142">APPLICATION</text>
+      <text x="468" y="190" fill="#69727C">SUPPORT · 30 DAYS</text>
+      <text x="256" y="82" fill="#69727C">HEADER SLOT · FLEX</text>
+     </g>
+    </svg>
+    <figcaption><span>Fig. 03 — Dimensional Drawing, Scoped Build</span><span>Variables, not invented numbers</span></figcaption>
+   </figure>
   <div class="timeline reveal">
    <span class="t-amt" data-i18n="timeAmt">Two to eight weeks</span>
    <span class="t-txt" data-i18n="timeTxt">— about two weeks from design sign-off for a scoped build; four to eight for a customised theme with content and QA.</span>
@@ -558,7 +664,8 @@ footer h4{font-size:11.5px;font-weight:500;letter-spacing:.32em;text-transform:u
   <div class="acc" id="faqAcc"></div>
  </div></section>
 
- <!-- ================= CONTACT ================= -->
+ <div class="rule-draw" aria-hidden="true"></div>
+  <!-- ================= CONTACT ================= -->
  <section id="contact"><div class="wrap">
   <div class="contact">
    <div>
@@ -611,7 +718,8 @@ footer h4{font-size:11.5px;font-weight:500;letter-spacing:.32em;text-transform:u
   <div class="foot-grid">
    <div class="foot-brand">
     <span class="b1">LOGAN</span><span class="b2">Solaman</span>
-    <p data-i18n="footTag">The Store Architect. Shopify systems built to last — established 2016, working remotely with brands worldwide.</p>
+    <img class="foot-sig" src="assets/signature.svg" alt="Logan — signature" width="168" height="52" loading="lazy" decoding="async">
+     <p data-i18n="footTag">The Store Architect. Shopify systems built to last — established 2016, working remotely with brands worldwide.</p>
    </div>
    <div>
     <h4 data-i18n="footExplore">Explore</h4>
@@ -1024,6 +1132,126 @@ $("#contactForm").addEventListener("submit",function(e){
 });
 
 applyCopy();
+</script>
+
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script>
+(function(){
+"use strict";
+var reduced=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+ /* ---- glsl-studies adapted: one subtle satin-cloud shader field in the hero.
+    DPR capped, ~30fps, pauses offscreen/hidden, static SVG art is the fallback. ---- */
+ (function(){
+  var cv=document.getElementById("heroSky"); if(!cv||reduced) return;
+  var gl=cv.getContext("webgl",{alpha:true,antialias:false,depth:false,stencil:false});
+  if(!gl) return;
+  var vs="attribute vec2 p;void main(){gl_Position=vec4(p,0.,1.);}";
+  var fs=["precision mediump float;uniform vec2 r;uniform float t;",
+   "float h(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}",
+   "float n(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);",
+   "return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+vec2(1,1)),f.x),f.y);}",
+   "float fbm(vec2 p){float v=0.,a=.55;for(int i=0;i<4;i++){v+=a*n(p);p=p*2.03+vec2(17.3,9.1);a*=.5;}return v;}",
+   "void main(){vec2 uv=gl_FragCoord.xy/r;vec2 p=uv*vec2(r.x/r.y,1.)*2.6;",
+   "float c=fbm(p+vec2(t*.016,t*.006)+fbm(p*1.4-t*.01));",
+   "float band=smoothstep(.38,.86,c)*smoothstep(1.02,.45,uv.y);",
+   "vec3 gold=vec3(.69,.55,.34),cream=vec3(.94,.90,.82),sage=vec3(.37,.45,.39);",
+   "vec3 col=mix(sage,cream,smoothstep(.45,.8,c));col=mix(col,gold,smoothstep(.72,.95,c)*.55);",
+   "gl_FragColor=vec4(col,band*.34);} "].join("");
+  function sh(type,src){var o=gl.createShader(type);gl.shaderSource(o,src);gl.compileShader(o);
+   return gl.getShaderParameter(o,gl.COMPILE_STATUS)?o:null;}
+  var v=sh(gl.VERTEX_SHADER,vs),f=sh(gl.FRAGMENT_SHADER,fs); if(!v||!f) return;
+  var pr=gl.createProgram();gl.attachShader(pr,v);gl.attachShader(pr,f);gl.linkProgram(pr);
+  if(!gl.getProgramParameter(pr,gl.LINK_STATUS)) return;
+  gl.useProgram(pr);
+  var buf=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,buf);
+  gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);
+  var loc=gl.getAttribLocation(pr,"p");gl.enableVertexAttribArray(loc);
+  gl.vertexAttribPointer(loc,2,gl.FLOAT,false,0,0);
+  var uR=gl.getUniformLocation(pr,"r"),uT=gl.getUniformLocation(pr,"t");
+  function size(){var dpr=Math.min(window.devicePixelRatio||1,1.25)*0.6;
+   cv.width=Math.max(2,cv.clientWidth*dpr);cv.height=Math.max(2,cv.clientHeight*dpr);
+   gl.viewport(0,0,cv.width,cv.height);}
+  size();window.addEventListener("resize",size,{passive:true});
+  var visible=true,last=0,start=performance.now();
+  if("IntersectionObserver" in window)new IntersectionObserver(function(e){visible=e[0].isIntersecting}).observe(cv);
+  (function loop(now){requestAnimationFrame(loop);
+   if(!visible||document.hidden||now-last<33)return; last=now;
+   gl.uniform2f(uR,cv.width,cv.height);
+   gl.uniform1f(uT,(now-start)/1000);
+   gl.drawArrays(gl.TRIANGLES,0,3);})(performance.now());
+ })();
+
+ /* ---- hairline adapted: isometric pillars, pointer-reactive, vanilla ---- */
+ (function(){
+  var svg=document.getElementById("loadSvg"); if(!svg)return;
+  var NS="http://www.w3.org/2000/svg",cols=9,rows=6,tw=46,th=23,cx=260,cy=64;
+  var pillars=[];
+  function pt(x,y,z){return [cx+(x-y)*tw/2,cy+(x+y)*th/2-z];}
+  function poly(pts,fill,op){var p=document.createElementNS(NS,"polygon");
+   p.setAttribute("points",pts.map(function(q){return q[0].toFixed(1)+","+q[1].toFixed(1)}).join(" "));
+   p.setAttribute("fill",fill);p.setAttribute("fill-opacity",op);
+   p.setAttribute("stroke","#122840");p.setAttribute("stroke-opacity",".55");p.setAttribute("stroke-width",".8");
+   svg.appendChild(p);return p;}
+  for(var y=0;y<rows;y++)for(var x=0;x<cols;x++){
+   var base=26+44*Math.abs(Math.sin(x*.7)*Math.cos(y*.9));
+   pillars.push({x:x,y:y,base:base,h:base,
+    top:poly([],"#EFE6D2",.95),left:poly([],"#FAF8F3",1),right:poly([],"#E4DED2",1)});
+  }
+  function draw(){
+   pillars.forEach(function(p){
+    var a=pt(p.x,p.y,p.h),b=pt(p.x+1,p.y,p.h),c=pt(p.x+1,p.y+1,p.h),d=pt(p.x,p.y+1,p.h);
+    var b0=pt(p.x+1,p.y,0),c0=pt(p.x+1,p.y+1,0),d0=pt(p.x,p.y+1,0);
+    function set(el,pts){el.setAttribute("points",pts.map(function(q){return q[0].toFixed(1)+","+q[1].toFixed(1)}).join(" "));}
+    set(p.top,[a,b,c,d]);set(p.left,[d,c,c0,d0]);set(p.right,[b,c,c0,b0]);
+   });
+  }
+  draw();
+  if(reduced)return;
+  var target=null,raf=null;
+  function tick(){
+   var moving=false;
+   pillars.forEach(function(p){
+    var want=p.base;
+    if(target){var dx=p.x-target[0],dy=p.y-target[1];
+     want=p.base+64*Math.exp(-(dx*dx+dy*dy)/3.2);}
+    p.h+=(want-p.h)*.14; if(Math.abs(want-p.h)>.3)moving=true;
+   });
+   draw(); raf=moving?requestAnimationFrame(tick):null;
+  }
+  function kick(){if(!raf)raf=requestAnimationFrame(tick);}
+  svg.addEventListener("pointermove",function(e){
+   var r=svg.getBoundingClientRect();
+   var mx=(e.clientX-r.left)/r.width*520,my=(e.clientY-r.top)/r.height*300;
+   var u=(mx-cx)/(tw/2),v=(my-cy-40)/(th/2);
+   target=[(u+v)/2,(v-u)/2];kick();
+  },{passive:true});
+  svg.addEventListener("pointerleave",function(){target=null;kick();},{passive:true});
+ })();
+
+ /* ---- GSAP: hero entrance, rule draws, case stagger. IO reveals remain the fallback. ---- */
+ window.addEventListener("load",function(){
+  if(reduced||!window.gsap)return;
+  var gsap=window.gsap;
+  if(window.ScrollTrigger)gsap.registerPlugin(window.ScrollTrigger);
+  var mm=gsap.matchMedia();
+  mm.add("(prefers-reduced-motion: no-preference)",function(){
+   gsap.from(".hero-in > *",{y:26,opacity:0,duration:1.15,ease:"power3.out",stagger:.13,delay:.15,clearProps:"transform"});
+   gsap.from(".strip-in .cell",{y:18,opacity:0,duration:.9,ease:"power3.out",stagger:.09,delay:.55,clearProps:"all"});
+   if(window.ScrollTrigger){
+    gsap.utils.toArray(".rule-draw").forEach(function(el){
+     gsap.from(el,{scaleX:0,opacity:0,duration:1.4,ease:"power3.inOut",
+      scrollTrigger:{trigger:el,start:"top 88%"}});
+    });
+    gsap.from("#workGrid .case",{y:34,opacity:0,duration:.95,ease:"power3.out",stagger:.07,clearProps:"transform,opacity",
+     scrollTrigger:{trigger:"#workGrid",start:"top 82%"}});
+    gsap.from(".machine,.spec",{y:26,opacity:0,duration:1,ease:"power3.out",clearProps:"transform,opacity",
+     scrollTrigger:{trigger:".machine",start:"top 85%"}});
+   }
+  });
+ });
+})();
 </script>
 </body>
 </html>
