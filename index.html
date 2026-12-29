@@ -350,8 +350,11 @@ footer h4{font-size:11.5px;font-weight:500;letter-spacing:.32em;text-transform:u
 .acc-btn .no,.step .no,.case .plate.no-shot .ns-k{color:var(--amber-ink)}
 form input::placeholder,form textarea::placeholder{color:#7C858F}
 :focus-visible{outline:2px solid var(--amber-ink);outline-offset:3px}
-.hero-veil{background:linear-gradient(180deg,rgba(13,30,49,.30) 0%,rgba(13,30,49,.18) 42%,rgba(13,30,49,.52) 100%)}
-#heroSky{position:absolute;inset:0;width:100%;height:100%;opacity:.6;pointer-events:none}
+.hero-veil{background:radial-gradient(ellipse 78% 62% at 50% 47%,rgba(7,17,29,.78) 0%,rgba(7,17,29,.62) 52%,rgba(7,17,29,.34) 82%,rgba(7,17,29,.22) 100%),linear-gradient(180deg,rgba(13,30,49,.46) 0%,rgba(13,30,49,.34) 42%,rgba(13,30,49,.62) 100%)}
+#heroSky{position:absolute;inset:0;width:100%;height:100%;opacity:.34;pointer-events:none}
+.hero-in{text-shadow:0 1px 18px rgba(7,17,29,.55)}
+.hero .eyebrow.on-dark{color:rgba(250,248,243,.94)}
+.hero .sub{color:rgba(250,248,243,.97)}
 .price.featured{background:linear-gradient(165deg,var(--dawn-2) 0%,var(--navy) 55%,var(--dawn-1) 100%)}
 footer{background:var(--navy) url("assets/pattern.svg") repeat;background-size:576px}
 .foot-sig{margin-top:34px;width:168px;height:auto;opacity:.92}
@@ -411,9 +414,9 @@ footer{background:var(--navy) url("assets/pattern.svg") repeat;background-size:5
  <div class="hero">
   <svg class="hero-art" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
    <rect width="1600" height="900" fill="#14273D"/>
-   <circle cx="800" cy="238" r="118" fill="#EFE6D2"/>
-   <circle cx="800" cy="238" r="170" fill="none" stroke="#EFE6D2" stroke-opacity=".35"/>
-   <circle cx="800" cy="238" r="226" fill="none" stroke="#EFE6D2" stroke-opacity=".16"/>
+   <circle cx="1215" cy="168" r="66" fill="#EFE6D2" fill-opacity=".52"/>
+   <circle cx="1215" cy="168" r="98" fill="none" stroke="#EFE6D2" stroke-opacity=".22"/>
+   <circle cx="1215" cy="168" r="134" fill="none" stroke="#EFE6D2" stroke-opacity=".10"/>
    <!-- left facade -->
    <g>
     <rect x="60" y="300" width="330" height="600" fill="#1B324E"/>
@@ -1158,7 +1161,7 @@ var reduced=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduc
    "float band=smoothstep(.38,.86,c)*smoothstep(1.02,.45,uv.y);",
    "vec3 gold=vec3(.69,.55,.34),cream=vec3(.94,.90,.82),sage=vec3(.37,.45,.39);",
    "vec3 col=mix(sage,cream,smoothstep(.45,.8,c));col=mix(col,gold,smoothstep(.72,.95,c)*.55);",
-   "gl_FragColor=vec4(col,band*.34);} "].join("");
+   "gl_FragColor=vec4(col,band*.18);} "].join("");
   function sh(type,src){var o=gl.createShader(type);gl.shaderSource(o,src);gl.compileShader(o);
    return gl.getShaderParameter(o,gl.COMPILE_STATUS)?o:null;}
   var v=sh(gl.VERTEX_SHADER,vs),f=sh(gl.FRAGMENT_SHADER,fs); if(!v||!f) return;
