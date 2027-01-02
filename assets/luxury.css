@@ -277,7 +277,7 @@ footer{margin-top:150px;background:var(--navy);color:var(--bg)}
 .foot-brand .b2{display:block;font-family:var(--serif);font-size:12px;letter-spacing:.52em;
  text-transform:uppercase;opacity:.75;margin-top:8px}
 .foot-brand p{color:rgba(250,248,243,.72);font-size:16px;margin-top:30px;max-width:380px}
-footer h4{font-size:11.5px;font-weight:500;letter-spacing:.32em;text-transform:uppercase;
+footer h3{font-size:11.5px;font-weight:500;letter-spacing:.32em;text-transform:uppercase;
  color:rgba(250,248,243,.55);margin-bottom:26px;font-family:var(--sans)}
 .foot-links a{display:block;font-family:var(--serif);font-size:18px;font-weight:500;
  padding:7px 0;color:rgba(250,248,243,.92)}
