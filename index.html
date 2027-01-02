@@ -137,6 +137,7 @@ header.solid .head-cta{background:var(--navy);border-color:var(--navy);color:var
 
 /* ---------- sections ---------- */
 section{padding:130px 0 0}
+section[id]{scroll-margin-top:84px}
 .sec-head{text-align:center;max-width:760px;margin:0 auto}
 .sec-head h2{font-size:clamp(36px,5.2vw,56px);line-height:1.15;margin-top:20px}
 .sec-head p{color:var(--grey);margin-top:22px;font-size:17.5px}
@@ -598,7 +599,7 @@ footer{background:var(--navy) url("assets/pattern.svg") repeat;background-size:5
    <p class="eyebrow" data-i18n="priceEyebrow">Pricing</p>
    <h2 data-i18n="priceTitle">Considered numbers,<br>confirmed in writing.</h2>
   </div>
-  <div class="price-grid" id="priceGrid"></div>
+  <div class="price-grid" id="priceGrid"><div class="price"><p class="mode">Scoped Build</p><p class="amt">US$1,500</p><ul><li>Custom design</li><li>A custom application</li><li>Performance and SEO work</li><li>Thirty days of post-launch support</li></ul><a class="btn line" href="#contact">Start a Project</a></div><div class="price featured"><p class="mode">Custom Build</p><p class="amt">US$4,900<small> +</small></p><ul><li>Bespoke theme engineering</li><li>Integrations and custom systems</li><li>The same work at established agencies runs to US$19,000 and beyond</li></ul><a class="btn solid-light" href="#contact">Start a Project</a></div></div>
    <figure class="spec reveal" aria-label="Technical drawing of a scoped build">
     <svg viewBox="0 0 880 300" role="img" aria-label="Monochrome dimensional drawing: scoped build, variables not invented numbers">
      <g stroke="#122840" fill="none" stroke-width="1.2">
@@ -1033,6 +1034,7 @@ function renderServices(){
  }).join("");
 }
 function renderPricing(){
+ if($("#priceGrid").children.length)return; /* static cards pre-rendered; PRICING is fallback only — keep in sync */
  $("#priceGrid").innerHTML=PRICING.map(function(p){
   return '<div class="price'+(p.featured?" featured":"")+'">'
    +'<p class="mode">'+esc(t(p.mode))+'</p>'
