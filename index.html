@@ -1005,7 +1005,7 @@ function plate(c){
  }
  var alt=c.name+" — screenshot of the actual site";
  return '<span class="plate"><img src="assets/cases/case'+num+'.webp" alt="'+esc(alt)+'"'
-  +' width="'+(c.n===19?900:800)+'" height="'+(c.n===19?599:600)+'" loading="lazy" decoding="async"></span>';
+  +' width="'+(c.n===19?900:800)+'" height="'+(c.n===19?599:(c.n===18?573:600))+'" loading="lazy" decoding="async"></span>';
 }
 function renderWork(){
  $("#workFilters").innerHTML=CATS.map(function(cat){
