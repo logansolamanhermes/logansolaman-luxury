@@ -385,11 +385,11 @@ window.TOOLS = [
     { k: "extra", type: "text", label: "TRACKING / ETA / ITEM", ph: "SF1234567 · arrives Thu" }],
   run: (i) => {
     const t = {
-      "Order shipped": `Subject: ${i.order} is on its way\n\nHi ${i.name},\n\nGood news — your order has shipped.\n${i.extra}\n\nYou'll get a second note when it lands. If anything looks off, reply here and a human answers.\n\n— the team`,
-      "Shipping delayed": `Subject: An honest update on ${i.order}\n\nHi ${i.name},\n\nYour order is running later than we promised. ${i.extra}\n\nNo action needed from you — and if the new date doesn't work, reply and we'll make it right.\n\n— the team`,
-      "Order cancelled": `Subject: ${i.order} — confirmed cancelled\n\nHi ${i.name},\n\nDone. Your order is cancelled and any payment released (refunds show in 3–5 business days).\n\nIf this was a mistake, reply within the hour and we'll try to catch it.\n\n— the team`,
-      "Refund issued": `Subject: Your refund for ${i.order}\n\nHi ${i.name},\n\nRefund issued: ${i.extra || "full amount"}. It lands in 3–5 business days depending on your bank.\n\nNo forms, no hoops. Thanks for giving us the chance.\n\n— the team`,
-      "Back in stock": `Subject: It's back — and you asked first\n\nHi ${i.name},\n\n${i.extra || "The item you watched"} is back in stock. Early list gets first pick — no code needed.\n\n— the team`,
+      "Order shipped": `Subject: ${i.order} is on its way\n\nHi ${i.name},\n\nGood news — your order has shipped.\n${i.extra}\n\nYou'll get a second note when it lands. If anything looks off, reply here and a human answers.\n\n — the team`,
+      "Shipping delayed": `Subject: An honest update on ${i.order}\n\nHi ${i.name},\n\nYour order is running later than we promised. ${i.extra}\n\nNo action needed from you — and if the new date doesn't work, reply and we'll make it right.\n\n — the team`,
+      "Order cancelled": `Subject: ${i.order} — confirmed cancelled\n\nHi ${i.name},\n\nDone. Your order is cancelled and any payment released (refunds show in 3–5 business days).\n\nIf this was a mistake, reply within the hour and we'll try to catch it.\n\n — the team`,
+      "Refund issued": `Subject: Your refund for ${i.order}\n\nHi ${i.name},\n\nRefund issued: ${i.extra || "full amount"}. It lands in 3–5 business days depending on your bank.\n\nNo forms, no hoops. Thanks for giving us the chance.\n\n — the team`,
+      "Back in stock": `Subject: It's back — and you asked first\n\nHi ${i.name},\n\n${i.extra || "The item you watched"} is back in stock. Early list gets first pick — no code needed.\n\n — the team`,
     };
     return t[i.type];
   } },
@@ -543,7 +543,7 @@ window.TOOLS = [
       "3-star mixed": `Appreciate you taking the time to write this. We'd rather earn a 5 than ask for one — tell us what would have made this a yes, and we'll do our best to make it right.`,
       "1-2 star complaint": `This isn't the experience we build for, and we're sorry. Reply with your order number and a human (not a queue) will sort it — replacement or refund, your call.`,
     };
-    return t[i.tone] + `\n\n— personalize the first line by quoting one phrase from their review`;
+    return t[i.tone] + `\n\n — personalize the first line by quoting one phrase from their review`;
   } },
 
 { id: "nps_calc", cat: "analytics", name: "nps_score", desc: "Net Promoter Score from a list of 0–10 responses.",
